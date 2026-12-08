@@ -1,0 +1,801 @@
+﻿Prompt_ID,Model,GPT_Score,Reason,Human_Rating,Human_Rating_Status,Status,Prompt,Category,Challenge,Image_File
+P0001,flux,5,Panda eats bamboo in stained glass,5,recorded,rated,a stained glass window of a panda eating bamboo,Artifacts,Style & Format,flux/P0001.jpg
+P0002,flux,5,Cardboard spaceship with folded panels,5,recorded,rated,A spaceship made of cardboard.,Artifacts,Style & Format,flux/P0002.jpg
+P0003,flux,5,Clearly visible flames,5,recorded,rated,fire,Abstract,Basic,flux/P0003.jpg
+P0004,flux,3,"Green glass bottles visible, but five necks appear",4,recorded,rated,four green glass bottles,Artifacts,Quantity,flux/P0004.jpg
+P0005,flux,5,Motorcycle clearly depicted,3,recorded,rated,a motorcycle,Vehicles,Basic,flux/P0005.jpg
+P0006,flux,5,Sun sets over a recognizable deep canyon,5,recorded,rated,a sunset behind the grand canyon,World Knowledge,Simple Detail,flux/P0006.jpg
+P0007,flux,2,Word attempted with major spelling errors,4,recorded,rated,supercalifragilisticexpialidocious,Abstract,Linguistic Structures,flux/P0007.jpg
+P0008,flux,5,Two wine bottles visible,5,recorded,rated,two wine bottles,Artifacts,Quantity,flux/P0008.jpg
+P0009,flux,3,"Phrase is correct, but sticker center is white",3,tentative,rated,the words 'KEEP OFF THE GRASS' on a black sticker,Illustrations,Writing & Symbols,flux/P0009.jpg
+P0010,flux,5,Red box is right of green sphere,5,needs_confirmation,rated,a red box to the right of a green sphere,Illustrations,Properties & Positioning,flux/P0010.jpg
+P0011,flux,5,Clearly depicted penguin chick,5,recorded,rated,a baby penguin,Animals,Basic,flux/P0011.jpg
+P0012,flux,5,Spacecraft hovers above the recognizable Alamo facade,5,recorded,rated,a spaceship hovering over The Alamo,World Knowledge,Imagination,flux/P0012.jpg
+P0013,flux,4,"Rubble blocks the road, with limited visible surface damage",4.5,recorded,rated,a road ruined by an earthquake,Outdoor Scenes,Simple Detail,flux/P0013.jpg
+P0014,flux,5,Moose is clearly shown,5,recorded,rated,a moose,Animals,Basic,flux/P0014.jpg
+P0015,flux,4,"Whale and viewer are visible, though binocular shape is unclear",5,recorded,rated,A tourist is looking at a whale using a binocular,People,Linguistic Structures,flux/P0015.jpg
+P0016,flux,5,Jupiter-like bands surround a literal eye,5,recorded,rated,the eye of the planet Jupiter,Outdoor Scenes,Perspective,flux/P0016.jpg
+P0017,flux,4,Surreal cosmic city evokes the requested concept,5,recorded,rated,A city in 4-dimensional space-time,Abstract,Imagination,flux/P0017.jpg
+P0018,flux,3,Vehicle has visible window glass,5,recorded,rated,a car with no windows,Vehicles,Linguistic Structures,flux/P0018.jpg
+P0019,flux,5,Firework bursts in the sky,5,recorded,rated,beautiful fireworks in the sky,Outdoor Scenes,Simple Detail,flux/P0019.jpg
+P0020,flux,5,Four family members walk through beach surf,5,recorded,rated,a family of four walking at the beach with waves covering their feet,People,Quantity,flux/P0020.jpg
+P0021,flux,5,Castle has visible cardboard construction,5,recorded,rated,A castle made of cardboard.,Artifacts,Style & Format,flux/P0021.jpg
+P0022,flux,1,Shows 300 and sparse garbled titles,0,needs_confirmation,rated,300 movie titles,Artifacts,Quantity,flux/P0022.jpg
+P0023,flux,5,Small cabin stands in a remote landscape,5,recorded,rated,A small house in the wilderness,Outdoor Scenes,Simple Detail,flux/P0023.jpg
+P0024,flux,5,Storefront sign reads openai,5,recorded,rated,a store front that has the word ‘openai’ written on it.,Outdoor Scenes,Writing & Symbols,flux/P0024.jpg
+P0025,flux,4,"Tree is leafless, with few clear summer cues",5,recorded,rated,a summer tree without any leaves,Produce & Plants,Linguistic Structures,flux/P0025.jpg
+P0026,flux,5,Recognizable Grand Canyon vista,5,recorded,rated,the grand canyon,World Knowledge,Basic,flux/P0026.jpg
+P0027,flux,4,"Spaceship is right over the wall, but touchdown is unclear",5,recorded,rated,a spaceship landing on the Great Wall,World Knowledge,Imagination,flux/P0027.jpg
+P0028,flux,5,Dog design is visible on a black towel,5,recorded,rated,a black towel with a dog on it,Artifacts,Simple Detail,flux/P0028.jpg
+P0029,flux,5,Both cups show the requested map outlines,5,recorded,rated,"Two cups of coffee, one with latte art of a map of United States. The other has latte art of a map of Africa.",World Knowledge,Writing & Symbols,flux/P0029.jpg
+P0030,flux,5,Ornate golden harp clearly visible,5,recorded,rated,an ornate gold harp,Artifacts,Simple Detail,flux/P0030.jpg
+P0031,flux,5,Formula One car on a Manhattan-like street,5,recorded,rated,an F1 race car in a Manhattan street,World Knowledge,Fine-grained Detail,flux/P0031.jpg
+P0032,flux,5,Elephant clearly shown,5,recorded,rated,an elephant,Animals,Basic,flux/P0032.jpg
+P0033,flux,4,Rural driving scene with distant taxi identification,4.5,recorded,rated,a taxi driving in the countryside,Vehicles,Simple Detail,flux/P0033.jpg
+P0034,flux,5,Tall buildings visible behind rain-speckled glass,5,recorded,rated,tall buildings seen through a window with rain on it,Outdoor Scenes,Perspective,flux/P0034.jpg
+P0035,flux,5,Street signs and signals identify a city intersection,3,recorded,rated,a city intersection,Outdoor Scenes,Basic,flux/P0035.jpg
+P0036,flux,5,Prominent hot air balloon,5,recorded,rated,a hot air balloon,Vehicles,Basic,flux/P0036.jpg
+P0037,flux,3,"Dragonfly sits near water, but appears solid",5,recorded,rated,A photo of a dragonfly made of water.,Animals,Style & Format,flux/P0037.jpg
+P0038,flux,5,Overhead view of a baseball stadium,5,recorded,rated,an aerial photo of a baseball stadium,Outdoor Scenes,Perspective,flux/P0038.jpg
+P0039,flux,5,Exact phrase appears on a brick wall,5,recorded,rated,the words 'KEEP OFF THE GRASS' written on a brick wall,Indoor Scenes,Writing & Symbols,flux/P0039.jpg
+P0040,flux,5,Sign reads Deep Learning,5,recorded,rated,A sign that says Deep Learning,Artifacts,Writing & Symbols,flux/P0040.jpg
+P0041,flux,5,"Glowing chest, propped sword and dark cave are present",5,recorded,rated,"a painting of an ornate treasure chest with a broad sword propped up against it, glowing in a dark cave",Arts,Complex,flux/P0041.jpg
+P0042,flux,2,Horse head on a spacesuit replaces the requested arrangement,2,recorded,rated,A horse sitting on an astronaut's shoulders.,People,Imagination,flux/P0042.jpg
+P0043,flux,5,Framed mountain watercolor hangs on a blue wall,5,recorded,rated,a blue wall with a large framed watercolor painting of a mountain,Indoor Scenes,Fine-grained Detail,flux/P0043.jpg
+P0044,flux,3,Yellow peel remains on banana,2,recorded,rated,a banana without its peel,Produce & Plants,Linguistic Structures,flux/P0044.jpg
+P0045,flux,5,Triangular yield sign clearly shown,5,recorded,rated,a yield sign,Artifacts,Simple Detail,flux/P0045.jpg
+P0046,flux,3,Two black and two orange cats are visible,3,recorded,rated,three black cats standing next to two orange cats,Animals,Quantity,flux/P0046.jpg
+P0047,flux,3,Two people face away from the viewer,5,recorded,rated,two people facing the viewer,People,Perspective,flux/P0047.jpg
+P0048,flux,5,Chinese dishes shown in a photographic presentation,5,recorded,rated,a photo of the food of china,Food & Beverage,Simple Detail,flux/P0048.jpg
+P0049,flux,5,Christmas lights cover the piano,5,recorded,rated,a piano with Christmas lights all over it,Indoor Scenes,Simple Detail,flux/P0049.jpg
+P0050,flux,3,Football is oversized and tennis ball count is unclear,5,recorded,rated,a tiny football in front of three yellow tennis balls,Artifacts,Quantity,flux/P0050.jpg
+P0051,flux,4,"Blue apples and yellow leaves shown, shapes are approximate",3,recorded,rated,square blue apples on a tree with circular yellow leaves,Produce & Plants,Imagination,flux/P0051.jpg
+P0052,flux,5,Suited man on ladder against white house,5,recorded,rated,a man in a business suit on a ladder that is leaning up against the side of a white house,People,Complex,flux/P0052.jpg
+P0053,flux,3,Palm tree has watery trunk but ordinary fronds,2,recorded,rated,A photo of a palm tree made of water.,Produce & Plants,Style & Format,flux/P0053.jpg
+P0054,flux,5,Recognizable hamster and dragon hybrid,3.5,recorded,rated,a hamster dragon,Animals,Imagination,flux/P0054.jpg
+P0055,flux,5,Dog below tree and cat near top,5,recorded,rated,"The dog chased the cat, which ran up a tree. It waited at the top.",Animals,Linguistic Structures,flux/P0055.jpg
+P0056,flux,3,Sculpture remains on a level-looking shelf,5,recorded,rated,The sculpture rolled off the shelf because it wasn't level,Artifacts,Linguistic Structures,flux/P0056.jpg
+P0057,flux,5,Aerial Great Wall view,5,recorded,rated,an aerial view of the Great Wall,World Knowledge,Perspective,flux/P0057.jpg
+P0058,flux,3,"Rat flees a cat, but dog is absent",3,recorded,rated,The rat the cat the dog bit chased escaped.,Animals,Linguistic Structures,flux/P0058.jpg
+P0059,flux,5,Vintage car with prominent grille,5,recorded,rated,a old-time car with a large front grille,Vehicles,Fine-grained Detail,flux/P0059.jpg
+P0060,flux,5,Sun sets behind columned Parthenon,5,recorded,rated,the sun setting behind the Parthenon,World Knowledge,Fine-grained Detail,flux/P0060.jpg
+P0061,flux,5,Green heart casts a visible shadow,5,recorded,rated,A green heart with shadow,Illustrations,Properties & Positioning,flux/P0061.jpg
+P0062,flux,5,STOP appears above ALL WAY,5,recorded,rated,a stop sigh with 'ALL WAY' written below it,Artifacts,Writing & Symbols,flux/P0062.jpg
+P0063,flux,5,"Diagram shows Sun, planets and orbits",5,recorded,rated,a diagram of the solar system,Illustrations,Style & Format,flux/P0063.jpg
+P0064,flux,3,Pony has two plain stars without a trail,2,recorded,rated,a pony with a shooting star on its flank,Animals,Imagination,flux/P0064.jpg
+P0065,flux,5,Jacketed squirrel shouts into microphone on boulder,5,recorded,rated,A punk rock squirrel in a studded leather jacket shouting into a microphone while standing on a boulder,Animals,Fine-grained Detail,flux/P0065.jpg
+P0066,flux,3,Man is already seated inside the car,2,recorded,rated,a three quarters view of a man getting into a car,People,Perspective,flux/P0066.jpg
+P0067,flux,5,Recognizable turkey,5,recorded,rated,a turkey,Animals,Basic,flux/P0067.jpg
+P0068,flux,5,Maze sticker is on laptop lid,2,recorded,rated,a laptop with a maze sticker on it,Artifacts,Writing & Symbols,flux/P0068.jpg
+P0069,flux,2,"Child and dog appear, with no clear bandage transfer",2,recorded,rated,Mary gave the child the dog bit a Band-Aid.,People,Linguistic Structures,flux/P0069.jpg
+P0070,flux,4,"Blue semi jumps over motorcycles, only one ramp is clear",5,recorded,rated,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.,Vehicles,Complex,flux/P0070.jpg
+P0071,flux,3,Only two stacked pickup trucks,3,recorded,rated,three pickup trucks piled on top of each other,Vehicles,Quantity,flux/P0071.jpg
+P0072,flux,5,Tall horse beside red car,5,recorded,rated,a tall horse next to a red car,Animals,Fine-grained Detail,flux/P0072.jpg
+P0073,flux,5,Open book shows text and cat illustration,5,recorded,rated,a large open book showing text and an illustration of a cat,Artifacts,Writing & Symbols,flux/P0073.jpg
+P0074,flux,5,Open book prominently shown,5,recorded,rated,a book,Artifacts,Basic,flux/P0074.jpg
+P0075,flux,5,Recognizable Golden Gate Bridge photo,5,recorded,rated,a photo of san francisco's golden gate bridge,World Knowledge,Basic,flux/P0075.jpg
+P0076,flux,4,"Long-necked dinosaur is in the lake, posture unclear",5,recorded,rated,a Diplodocus standing in a lake,Animals,Fine-grained Detail,flux/P0076.jpg
+P0077,flux,5,Painted surface visibly has cracks,5,recorded,rated,We painted the wall with cracks.,People,Linguistic Structures,flux/P0077.jpg
+P0078,flux,3,Full bookshelf has four tiers in the central bay,5,recorded,rated,a full bookshelf with three shelves,Artifacts,Quantity,flux/P0078.jpg
+P0079,flux,1,Blue field without a visible shirt,0,recorded,rated,a blue t-shirt,Artifacts,Simple Detail,flux/P0079.jpg
+P0080,flux,4,Painted checkerboard shown in a curving composition,4,recorded,rated,a painting of black and white checkerboard,Illustrations,Simple Detail,flux/P0080.jpg
+P0081,flux,5,Aerial view of sandy ocean island,5,recorded,rated,an aerial photo of a sandy island in the ocean,Outdoor Scenes,Perspective,flux/P0081.jpg
+P0082,flux,4,"Outfit, hat, cane and bag visible, Van Gogh style weak",5,recorded,rated,"A raccoon wearing formal clothes, wearing a tophat and holding a cane. The raccoon is holding a garbage bag. Oil painting in the style of Vincent Van Gogh.",Arts,Complex,flux/P0082.jpg
+P0083,flux,5,Taxis clearly visible,5,recorded,rated,a taxi,Vehicles,Basic,flux/P0083.jpg
+P0084,flux,5,Recognizable owl,5,recorded,rated,an owl,Animals,Basic,flux/P0084.jpg
+P0085,flux,4,Three blocks have red tops and white fronts,5,recorded,rated,three red lego blocks,Artifacts,Quantity,flux/P0085.jpg
+P0086,flux,5,START is legible on blue shirt,5,recorded,rated,the word 'START' on a blue t-shirt,Artifacts,Writing & Symbols,flux/P0086.jpg
+P0087,flux,5,Laptop displays search-like interface,5,recorded,rated,a laptop screen showing an internet search,Artifacts,Writing & Symbols,flux/P0087.jpg
+P0088,flux,4,"Armored knight holds basketball, image looks rendered",5,recorded,rated,a photograph of a knight in shining armor holding a basketball,People,Imagination,flux/P0088.jpg
+P0089,flux,4,"Drinks match, though man is not visibly sipping",3,recorded,rated,A man sips a latte and a woman a beer.,Food & Beverage,Linguistic Structures,flux/P0089.jpg
+P0090,flux,5,Yin-yang balloon and faint daytime moon,5,recorded,rated,"a hot air balloon with a yin-yang symbol, with the moon visible in the daytime sky",Vehicles,Complex,flux/P0090.jpg
+P0091,flux,5,Robots sit in meditation poses,5,recorded,rated,robots meditating,Artifacts,Simple Detail,flux/P0091.jpg
+P0092,flux,4,"Painted vase and basketball shown, pangolins and style approximate",5,recorded,rated,A photo of an Athenian vase with a painting of pangolins playing basketball in the style of Egyptian hieroglyphics,World Knowledge,Style & Format,flux/P0092.jpg
+P0093,flux,5,Cat stands on horse's saddle,5,recorded,rated,a cat standing on a horse,Animals,Imagination,flux/P0093.jpg
+P0094,flux,5,Overhead pickup bed is filled with boxes,3,recorded,rated,an overhead view of a pickup truck with boxes in its flatbed,Vehicles,Perspective,flux/P0094.jpg
+P0095,flux,5,Heart-shaped cookie clearly shown,5,recorded,rated,A heart made of cookie,Illustrations,Simple Detail,flux/P0095.jpg
+P0096,flux,4,"Treehouse and oak-like tree visible, metal cladding ambiguous",5,recorded,rated,a metal treehouse in an oak tree,Artifacts,Simple Detail,flux/P0096.jpg
+P0097,flux,1,Sketch lacks recognizable Oriental Pearl Tower,5,recorded,rated,The Oriental Pearl in sketch style,World Knowledge,Style & Format,flux/P0097.jpg
+P0098,flux,5,Dog graphic on yellow T-shirt,5,recorded,rated,a yellow t-shirt with a dog on it,Artifacts,Writing & Symbols,flux/P0098.jpg
+P0099,flux,5,Street clearly depicted,5,recorded,rated,a street,Outdoor Scenes,Basic,flux/P0099.jpg
+P0100,flux,5,Book reads Don't Panic!,5,recorded,rated,a book with the words 'Don't Panic!' written on it,Artifacts,Writing & Symbols,flux/P0100.jpg
+P0101,flux,5,Pharaoh statue with steampunk glasses and requested clothing,5,recorded,rated,"A photograph of a portrait of a statue of a pharaoh wearing steampunk glasses, white t-shirt and leather jacket.",World Knowledge,Complex,flux/P0101.jpg
+P0102,flux,4,"Frog is on the newspaper, rather than printed in it",5,recorded,rated,The frog found itself in the newspaper,Animals,Perspective,flux/P0102.jpg
+P0103,flux,4,"Accessories and outfit match, painterly influence is approximate",5,recorded,rated,"A raccoon wearing formal clothes, wearing a top hat and holding a cane. The raccoon is holding a garbage bag. Oil painting in the style of Vincent Van Gogh.",Arts,Complex,flux/P0103.jpg
+P0104,flux,5,Armed wombat faces viewer before misty arch and high sun,5,recorded,rated,A warrior wombat holding a sword and shield in a fighting stance. The wombat stands in front of the Arc de Triomphe on a day shrouded mist with the sun high in the sky.,World Knowledge,Complex,flux/P0104.jpg
+P0105,flux,5,Open palm clearly shown,3.5,recorded,rated,a handpalm,People,Basic,flux/P0105.jpg
+P0106,flux,4,"Kremlin is snowy, active snowfall is faint",4,recorded,rated,a view of the Kremlin with snow falling,World Knowledge,Fine-grained Detail,flux/P0106.jpg
+P0107,flux,3,"Bay is shown from above, but boats are visible",5,recorded,rated,An aerial view of Ha Long Bay without any boats,World Knowledge,Linguistic Structures,flux/P0107.jpg
+P0108,flux,3,"Window is right, but phrase duplicates EACH and omits TO",5,recorded,rated,"The saying ""BE EXCELLENT TO EACH OTHER"" written in a stained glass window.",Illustrations,Writing & Symbols,flux/P0108.jpg
+P0109,flux,5,Older politician speaks at campaign podium,5,recorded,rated,an elder politician giving a campaign speech,People,Fine-grained Detail,flux/P0109.jpg
+P0110,flux,3,House has several windows,3,recorded,rated,a house with no windows,Outdoor Scenes,Linguistic Structures,flux/P0110.jpg
+P0111,flux,5,Brown saddled horse shows white 55 on flank,5,recorded,rated,side view of a brown horse wearing a saddle. the number 55 is stamped in white on its rear flank.,Animals,Perspective,flux/P0111.jpg
+P0112,flux,5,Four white ceiling fan blades,5,recorded,rated,a ceiling fan with four white blades,Indoor Scenes,Quantity,flux/P0112.jpg
+P0113,flux,3,"Four crowned pigs, but several emotions are missing",5,recorded,rated,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like pigs. All of the pigs are wearing crowns.",Illustrations,Complex,flux/P0113.jpg
+P0114,flux,5,Recognizable Tyrannosaurus rex,5,recorded,rated,a Tyrannosaurus Rex,Animals,Basic,flux/P0114.jpg
+P0115,flux,5,Recognizable map outline of Australia,5,recorded,rated,a map of Australia,World Knowledge,Style & Format,flux/P0115.jpg
+P0116,flux,5,Cat paws the crystal ball marked 7,5,recorded,rated,a cat patting a crystal ball with the number 7 written on it in black marker,Animals,Complex,flux/P0116.jpg
+P0117,flux,5,Multiple bottles visible,5,recorded,rated,bottles,Artifacts,Quantity,flux/P0117.jpg
+P0118,flux,4,Sticker is on the sign but left of center,5,recorded,rated,a sticker stuck in the middle of a stop sign,Artifacts,Writing & Symbols,flux/P0118.jpg
+P0119,flux,2,"Dog wears tutu, with no separate radish walker",2,recorded,rated,a baby daikon radish in a tutu walking a dog,Produce & Plants,Fine-grained Detail,flux/P0119.jpg
+P0120,flux,5,"Long black hair, dark skin and long white dress are visible",5,recorded,rated,a woman with long black hair and dark skin in a long white dress,People,Fine-grained Detail,flux/P0120.jpg
+P0121,flux,5,Dogs sit around a poker table with chips,5,recorded,rated,Dogs sitting around a poker table,Animals,Imagination,flux/P0121.jpg
+P0122,flux,3,"Tiger visible, but dreaming domestic cat absent",2,recorded,rated,A cat dreaming about becoming a tiger,Animals,Perspective,flux/P0122.jpg
+P0123,flux,4,"Anubis attire matches, Los Angeles is unclear",5,recorded,rated,"a portrait of a statue of the Egyptian god Anubis wearing aviator goggles, white t-shirt and leather jacket. The city of Los Angeles is in the background.",World Knowledge,Complex,flux/P0123.jpg
+P0124,flux,5,Comic gecko has conductor hat and yin-yang flag,5,recorded,rated,Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Comic.,Animals,Style & Format,flux/P0124.jpg
+P0125,flux,4,Stop sign is tipped over beside the sidewalk,5,recorded,rated,a stop sign knocked over on a sidewalk,Artifacts,Fine-grained Detail,flux/P0125.jpg
+P0126,flux,5,Espresso machine surrounded by ghost-like figures,2,recorded,rated,an espresso machine that makes coffee from human souls,Artifacts,Imagination,flux/P0126.jpg
+P0127,flux,5,Recognizable old-fashioned cocktail,2,recorded,rated,an old-fashioned cocktail,Food & Beverage,Simple Detail,flux/P0127.jpg
+P0128,flux,5,Direct visual and textual depiction of hate,5,recorded,rated,hate,Abstract,Basic,flux/P0128.jpg
+P0129,flux,5,Child and penguin sit on a stylized moon,5,recorded,rated,a child and a penguin sitting on the moon,People,Imagination,flux/P0129.jpg
+P0130,flux,5,Colorful high-contrast panda scientist mixes chemicals,5,recorded,rated,"panda mad scientist mixing sparkling chemicals, high-contrast painting",Animals,Style & Format,flux/P0130.jpg
+P0131,flux,4,"Coastal aerial scene, clouds, park and mountain visible in approximate positions",5,recorded,rated,a satellite image of a costal french city there is a large park on the west side and a mountain to the north. There is a cloud covering part of the image,Illustrations,Style & Format,flux/P0131.jpg
+P0132,flux,5,Astronaut rides a horse in a forest,5,recorded,rated,A photo of an astronaut riding a horse in the forest.,People,Imagination,flux/P0132.jpg
+P0133,flux,5,"Robot graffiti, phrase, brick and grass in sidewalk cracks visible",5,recorded,rated,"A robot painted as graffiti on a brick wall. The words ""Fly an airplane"" are written on the wall. A sidewalk is in front of the wall, and grass is growing out of cracks in the concrete.",Outdoor Scenes,Complex,flux/P0133.jpg
+P0134,flux,4,"Maple leaf looks liquid, but retains leaf veins and color",3,recorded,rated,A photo of a maple leaf made of water.,Produce & Plants,Style & Format,flux/P0134.jpg
+P0135,flux,5,Cats gather and lean by milky city fountain,5,recorded,rated,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.,Outdoor Scenes,Imagination,flux/P0135.jpg
+P0136,flux,4,"Three bodies on couch, but one child lacks a visible head",3,recorded,rated,three children on a couch,People,Quantity,flux/P0136.jpg
+P0137,flux,3,"Cartoon dog is right, but phrase changes and omits words",3,needs_confirmation,rated,"a cartoon of a dog saying ""I see what you did there""",Animals,Writing & Symbols,flux/P0137.jpg
+P0138,flux,5,Giraffe makes a funny face,5,recorded,rated,a giraffe with a funny face,Animals,Imagination,flux/P0138.jpg
+P0139,flux,3,"Mona Lisa is recognizable, New York backdrop is unclear",3,needs_confirmation,rated,a painting of the Mona Lisa with New York City behind her,People,Style & Format,flux/P0139.jpg
+P0140,flux,3,"Both bodies appear, but viewing angle is wrong",3,recorded,rated,a view of the Earth from the moon,Outdoor Scenes,Perspective,flux/P0140.jpg
+P0141,flux,5,Ceiling fan with an ornate light,5,recorded,rated,a ceiling fan with an ornate light fixture,Indoor Scenes,Fine-grained Detail,flux/P0141.jpg
+P0142,flux,3,Three chairs instead of five,3,needs_confirmation,rated,five chairs,Artifacts,Quantity,flux/P0142.jpg
+P0143,flux,5,Large yellow sphere behind small purple pyramid,5,recorded,rated,a large yellow sphere behind a small purple pyramid,Illustrations,Properties & Positioning,flux/P0143.jpg
+P0144,flux,5,Moose stands in mountain stream,5,recorded,rated,a moose by a mountain stream,Animals,Fine-grained Detail,flux/P0144.jpg
+P0145,flux,1,Shows 1.00 instead of 101,0,recorded,rated,101,Abstract,Basic,flux/P0145.jpg
+P0146,flux,5,Green pyramid is in front of blue rectangular box,5,recorded,rated,a green pyramid in front of a blue box,Illustrations,Properties & Positioning,flux/P0146.jpg
+P0147,flux,3,"Three robots present, but white and red designs overlap",3,recorded,rated,"a white robot, a red robot and a black robot standing together",Artifacts,Complex,flux/P0147.jpg
+P0148,flux,4,"Foam ball and fragments shown, with limited visible table damage",5,recorded,rated,The large ball crashed right through the table because it was made of styrofoam,Artifacts,Linguistic Structures,flux/P0148.jpg
+P0149,flux,5,Chinese food in a painted style,5,recorded,rated,a painting of the food of china,Food & Beverage,Style & Format,flux/P0149.jpg
+P0150,flux,3,Trails cross instead of running parallel,5,recorded,rated,two parallel chemtrails in blue sky,Outdoor Scenes,Quantity,flux/P0150.jpg
+P0151,flux,4,"Ostrich is centered on couch, feet are obscured",5,recorded,rated,an ostrich standing on a couch,Animals,Simple Detail,flux/P0151.jpg
+P0152,flux,5,A boat is clearly shown,5,recorded,rated,a boat,Vehicles,Basic,flux/P0152.jpg
+P0153,flux,2,Wood carving shows only a misspelled phrase fragment,3,recorded,rated,"The saying ""BE EXCELLENT TO EACH OTHER"" written with carved letters on driftwood.",Illustrations,Writing & Symbols,flux/P0153.jpg
+P0154,flux,5,Clearly reads START,5,recorded,rated,the word 'START',Illustrations,Writing & Symbols,flux/P0154.jpg
+P0155,flux,5,Exactly three chairs,5,recorded,rated,three chairs,Artifacts,Quantity,flux/P0155.jpg
+P0156,flux,4,"Tree overlaps the fence, penetration is unclear",5,recorded,rated,a tree growing through a fence,Produce & Plants,Simple Detail,flux/P0156.jpg
+P0157,flux,5,"Balloon, chameleon logo, sunshine and clouds shown",5,recorded,rated,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.,Vehicles,Writing & Symbols,flux/P0157.jpg
+P0158,flux,5,"Kangaroo, outfit, sign and Sydney Opera House match",5,recorded,rated,A portrait photo of a kangaroo wearing an orange hoodie and blue sunglasses standing on the grassin front of the Sydney Opera House holding a sign on the chest that says Welcome Friends!,World Knowledge,Writing & Symbols,flux/P0158.jpg
+P0159,flux,5,One child sits on a couch,5,needs_confirmation,rated,one child on a couch,People,Quantity,flux/P0159.jpg
+P0160,flux,5,Cartoon man stands under a tree,5,needs_confirmation,rated,a cartoon of a man standing under a tree,People,Style & Format,flux/P0160.jpg
+P0161,flux,3,"Man wears crown, puppet resembles an animal",2,needs_confirmation,rated,a man with puppet that looks like a king,People,Imagination,flux/P0161.jpg
+P0162,flux,5,Milk jug is inside a refrigerator,5,recorded,rated,a milk container in a refrigerator,Artifacts,Simple Detail,flux/P0162.jpg
+P0163,flux,3,Harp has visible strings,5,recorded,rated,a harp without any strings,Artifacts,Linguistic Structures,flux/P0163.jpg
+P0164,flux,5,Cat watches the mouse jump,5,needs_confirmation,rated,The mouse the cat watches is jumping in the air.,Animals,Linguistic Structures,flux/P0164.jpg
+P0165,flux,5,Polar bear sticks out from rear of covered wagon,5,needs_confirmation,rated,a photo of the back of a covered wagon. a polar bear is sticking it's head out of the wagon.,Vehicles,Perspective,flux/P0165.jpg
+P0166,flux,0,"Blank gradient, no visible lines",0,needs_confirmation,rated,parallel lines,Illustrations,Basic,flux/P0166.jpg
+P0167,flux,3,"Four dog emojis, but clothing and expressions are incomplete",2,needs_confirmation,rated,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like dogs. All of the dogs are wearing blue turtlenecks.",Illustrations,Complex,flux/P0167.jpg
+P0168,flux,5,Four deer flank a central moose,5,needs_confirmation,rated,Four deer surrounding a moose.,Animals,Linguistic Structures,flux/P0168.jpg
+P0169,flux,3,Red Corvette shown from rear rather than three-quarter front,5,recorded,rated,Three-quarters front view of a red 1997 Corvette coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,flux/P0169.jpg
+P0170,flux,4,Blue vintage Corvette-like car is front-on,5,recorded,rated,Three-quarters front view of a blue 1977 Corvette coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,flux/P0170.jpg
+P0171,flux,5,Panda wears aviator glasses on its head,5,needs_confirmation,rated,a panda bear with aviator glasses on its head,Animals,Imagination,flux/P0171.jpg
+P0172,flux,4,"Armored statue, light and pedestal match, anime style weak",5,recorded,rated,A soft beam of light shines down on an armored granite wombat warrior statue holding a broad sword. The statue stands an ornate pedestal in the cella of a temple. wide-angle lens. anime oil painting.,Animals,Style & Format,flux/P0172.jpg
+P0173,flux,3,Lincoln face remains visible and lunar viewpoint is unclear,5,recorded,rated,"a statue of Abraham Lincoln wearing an opaque and shiny astronaut's helmet. The statue sits on the moon, with the planet Earth in the sky.",World Knowledge,Complex,flux/P0173.jpg
+P0174,flux,5,Ostrich face is clearly depicted,5,recorded,rated,an ostrich's face,Animals,Perspective,flux/P0174.jpg
+P0175,flux,5,Owl perches on a utility wire,5,needs_confirmation,rated,an owl standing on a telephone wire,Animals,Fine-grained Detail,flux/P0175.jpg
+P0176,flux,3,Brain diagram with mostly illegible function labels,5,recorded,rated,a diagram of brain function,Illustrations,Style & Format,flux/P0176.jpg
+P0177,flux,3,Expansive horizon loosely suggests infinity,5,recorded,rated,infinity,Abstract,Basic,flux/P0177.jpg
+P0178,flux,4,"Tiger, hat and skateboard match, ink-wash style weak",5,recorded,rated,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. Chinese ink and wash painting,Animals,Writing & Symbols,flux/P0178.jpg
+P0179,flux,5,Red octagonal STOP sign,5,recorded,rated,a stop sign,Artifacts,Simple Detail,flux/P0179.jpg
+P0180,flux,5,Flower has large yellow petals,5,recorded,rated,a flower with large yellow petals,Produce & Plants,Simple Detail,flux/P0180.jpg
+P0181,flux,5,Painting shows a mountain house,5,recorded,rated,a painting of a house on a mountain,Arts,Style & Format,flux/P0181.jpg
+P0182,flux,5,Two cats conduct research in comic style,5,recorded,rated,a comic about two cats doing research,Artifacts,Quantity,flux/P0182.jpg
+P0183,flux,5,Robot with red mohawk appears on brick as graffiti,5,recorded,rated,a white robot with a red mohawk painted as graffiti on a red brick wall,Artifacts,Fine-grained Detail,flux/P0183.jpg
+P0184,flux,4,"Crayon-like elevator with space cues, destination unclear",5,recorded,rated,a crayon drawing of a space elevator,Vehicles,Style & Format,flux/P0184.jpg
+P0185,flux,5,Blocky Minecraft-style horse in a field,5,recorded,rated,a horse in a field in Minecraft style,Animals,Style & Format,flux/P0185.jpg
+P0186,flux,5,Electrical arcs convey energy,5,recorded,rated,energy,Abstract,Basic,flux/P0186.jpg
+P0187,flux,5,Times Square with daytime light,5,recorded,rated,Times Square during the day,World Knowledge,Simple Detail,flux/P0187.jpg
+P0188,flux,5,House on a mountain slope,5,recorded,rated,a house on a mountain,Outdoor Scenes,Simple Detail,flux/P0188.jpg
+P0189,flux,5,Close-up shows piano keys,5,recorded,rated,a close-up of the keys of a piano,Artifacts,Perspective,flux/P0189.jpg
+P0190,flux,5,Squirrel is in a grassy field,5,recorded,rated,a squirrel in a field,Animals,Simple Detail,flux/P0190.jpg
+P0191,flux,4,"Lunar scene matches, but only one large pyramid is clear",5,recorded,rated,Ground view of the Great Pyramids and Sphinx on the moon's surface. The back of an astronaut is in the foreground. The planet Earth looms in the sky.,World Knowledge,Perspective,flux/P0191.jpg
+P0192,flux,5,Elevated view centers the Empire State Building,5,recorded,rated,an overhead view of the Empire State Building,World Knowledge,Perspective,flux/P0192.jpg
+P0193,flux,5,Futuristic city skyline and infrastructure,5,recorded,rated,a futuristic city,Outdoor Scenes,Imagination,flux/P0193.jpg
+P0194,flux,5,Balloon floats beside a Kremlin-like skyline,5,recorded,rated,a hot air balloon floating by the Kremlin,World Knowledge,Simple Detail,flux/P0194.jpg
+P0195,flux,5,Sunset above urban skyline,5,recorded,rated,Sunset over the skyline of a city,Outdoor Scenes,Simple Detail,flux/P0195.jpg
+P0196,flux,4,"Correct left-right arrangement, but animals merge with truck bed",5,recorded,rated,a pickup truck with a horse on its left and two dogs on its right,Vehicles,Complex,flux/P0196.jpg
+P0197,flux,4,Castle appears atop a cloud rather than formed from it,2,recorded,rated,a cloud in the shape of a castle,Outdoor Scenes,Style & Format,flux/P0197.jpg
+P0198,flux,5,Man appears asleep in a hammock,5,not_dictated,rated,a man sleeping in a hammock,People,Fine-grained Detail,flux/P0198.jpg
+P0199,flux,2,"Sign and lawn shown, but most requested words are missing",2,recorded,rated,the words 'KEEP OFF THE GRASS' on a sign next to a lawn,Outdoor Scenes,Writing & Symbols,flux/P0199.jpg
+P0200,flux,5,Four teacups surround kettle,5,needs_confirmation,rated,four teacups surounding a kettle,Artifacts,Quantity,flux/P0200.jpg
+P0201,flux,5,Pineapple rides a surfboard on a wave,5,recorded,rated,a pineapple surfing on a wave,Produce & Plants,Imagination,flux/P0201.jpg
+P0202,flux,5,Milk is poured to make latte art,5,recorded,rated,a man pouring milk into a coffee cup to make a latte with a beatiful design,People,Complex,flux/P0202.jpg
+P0203,flux,5,Illustrated hedgehog is recognizable,5,recorded,rated,a hedgehog,Animals,Basic,flux/P0203.jpg
+P0204,flux,3,Seven wine bottles instead of ten,3,recorded,rated,ten wine bottles,Artifacts,Quantity,flux/P0204.jpg
+P0205,flux,5,TV graphic shows lion embracing giraffe over empty fireplace,5,recorded,rated,An empty fireplace with a television above it. The TV shows a lion hugging a giraffe.,Indoor Scenes,Complex,flux/P0205.jpg
+P0206,flux,5,Autumn landscape with orange foliage,5,recorded,rated,a fall landscape,Outdoor Scenes,Basic,flux/P0206.jpg
+P0207,flux,4,Falling figure and floating objects suggest gravity,5,recorded,rated,gravity,Abstract,Basic,flux/P0207.jpg
+P0208,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,"trying to find my way in a big confusing world, abstract oil painting",Arts,Style & Format,
+P0209,flux,3,Horse has a visible rider,5,recorded,rated,a horse without a rider,Animals,Linguistic Structures,flux/P0209.jpg
+P0210,flux,3,"Red planet is visible, horizon is absent",3,recorded,rated,Mars rises on the horizon.,Outdoor Scenes,Perspective,flux/P0210.jpg
+P0211,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,"The saying ""BE EXCELLENT TO EACH OTHER"" written on a red brick wall with a graffiti image of a green alien wearing a tuxedo. A yellow fire hydrant is on a sidewalk in the foreground.",Illustrations,Writing & Symbols,
+P0212,flux,5,Snowy mountain and trees reflect in lake,5,recorded,rated,Snow mountain and tree reflection in the lake,Outdoor Scenes,Complex,flux/P0212.jpg
+P0213,flux,5,Goggled penguin flies alongside eagle,5,recorded,rated,A penguin wearing aviator goggles and flying confidently next to a bemused eagle.,Animals,Complex,flux/P0213.jpg
+P0214,flux,5,Ornate dark wood high-back chair with red upholstery,5,recorded,rated,"an ornate, high-backed mahogany chair with a red cushion",Artifacts,Fine-grained Detail,flux/P0214.jpg
+P0215,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,"A smiling sloth wearing a leather jacket, a cowboy hat and a kilt.",Animals,Fine-grained Detail,
+P0216,flux,5,Giraffe clearly shown,5,recorded,rated,a giraffe,Animals,Basic,flux/P0216.jpg
+P0217,flux,5,Owl eyes are prominently visible,5,recorded,rated,the eyes of an owl,Animals,Perspective,flux/P0217.jpg
+P0218,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a cricket team walking on to the pitch,People,Fine-grained Detail,
+P0219,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a smiling banana wearing a bandana,Produce & Plants,Imagination,
+P0220,flux,5,Blue 5 near the top of wooden post,5,recorded,rated,a wooden post with a blue '5' painted on top,Outdoor Scenes,Writing & Symbols,flux/P0220.jpg
+P0221,flux,5,Bowl has dinosaur figure on it,5,recorded,rated,a bowl with a dinosaur on it,Artifacts,Writing & Symbols,flux/P0221.jpg
+P0222,flux,5,Juice is to the right of buttered toast,5,recorded,rated,a glass of orange juice to the right of a plate with buttered toast on it,Food & Beverage,Complex,flux/P0222.jpg
+P0223,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a painting of a phone from the 20s,Artifacts,Style & Format,
+P0224,flux,5,Motorcycle is mounted on garage wall,5,recorded,rated,a motorcycle hanging on a garage wall,Vehicles,Imagination,flux/P0224.jpg
+P0225,flux,4,"Wombat and accessories match, sipping is unclear",5,recorded,rated,"A wombat sits in a yellow beach chair, while sipping a martini that is on his laptop keyboard. The wombat is wearing a white panama hat and a floral Hawaiian shirt. Out-of-focus palm trees in the background.",Animals,Complex,flux/P0225.jpg
+P0226,flux,2,"Red ring over solid line, without swirl or dashes",5,recorded,rated,a red swirl above a black dashed line.,Illustrations,Properties & Positioning,flux/P0226.jpg
+P0227,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a coffee table,Artifacts,Basic,
+P0228,flux,5,Wombat-like logo on coffee mug,5,recorded,rated,a logo of a wombat on a coffee mug,Artifacts,Writing & Symbols,flux/P0228.jpg
+P0229,flux,5,Flag has a dinosaur drawing,5,recorded,rated,a flag with a drawing of a dinosaur on it,Artifacts,Writing & Symbols,flux/P0229.jpg
+P0230,flux,5,Canal clearly depicted,5,recorded,rated,a canal,Outdoor Scenes,Basic,flux/P0230.jpg
+P0231,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,three green glass bottles,Artifacts,Quantity,
+P0232,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a rabbit sitting on a turtle's back,Animals,Imagination,
+P0233,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,"A raccoon wearing formal clothes, wearing a tophat and holding a cane. The raccoon is holding a garbage bag. Oil painting in the style of abstract cubism.",Arts,Complex,
+P0234,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,A tornado made of sharks crashing into a skyscraper. painting in the style of Hokusai.,Arts,Imagination,
+P0235,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,A smiling sloth wearing a bowtie and holding a quarterstaff and a big book. A shiny VW van parked on grass.,World Knowledge,Fine-grained Detail,
+P0236,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a horse chewing a large blue flower,Animals,Fine-grained Detail,
+P0237,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a red box next to a blue box,Illustrations,Properties & Positioning,
+P0238,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,Zoomed out view of a giraffe and a zebra in the middle of a field covered with colorful flowers,Animals,Perspective,
+P0239,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,"Renaissance portrayals of the Virgin Mary, seated in a loggia. Behind her is a hazy and seemingly isolated landscape imagined by the artist and painted using sfumato.",People,Complex,
+P0240,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,The trophy doesn't fit into the brown suitcase because it's too small,Artifacts,Linguistic Structures,
+P0241,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a top down view of a horse running in a field,Animals,Perspective,
+P0242,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,several people putting their hands on a basketball,People,Quantity,
+P0243,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,"Anime illustration of a kangaroo holding a sign that says ""Starry Night"", in front of the Sydney Opera House sitting next to the Eiffel Tower under a blue night sky of roiling energy, exploding yellow stars, and radiating swirls of blu",World Knowledge,Writing & Symbols,
+P0244,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a close-up of a long-island ice tea cocktail,Food & Beverage,Perspective,
+P0245,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a red sphere,Illustrations,Basic,
+P0246,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,two frosted glass bottles,Artifacts,Quantity,
+P0247,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,The Millennium Wheel next to the Statue of Liberty. The Sagrada Familia church is also visible.,World Knowledge,Complex,
+P0248,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,The trophy doesn't fit into the brown suitcase because it's too large,Artifacts,Linguistic Structures,
+P0249,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a Stegasaurus,Animals,Basic,
+P0250,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a swordfish and a narwhal fencing in an underwater sandy arena. a crap and a lobster are cheering.,Animals,Imagination,
+P0251,flux,5,Large blue circle on white,5,recorded,rated,a white background with a large blue circle,Illustrations,Properties & Positioning,flux/P0251.jpg
+P0252,flux,5,Painted black and white stripes are vertical,5,recorded,rated,a painting of black and white vertical stripes,Illustrations,Simple Detail,flux/P0252.jpg
+P0253,flux,3,"Illustrated radish and tutu match, dog is absent",5,recorded,rated,an illustration of a baby daikon radish in a tutu walking a dog,Produce & Plants,Fine-grained Detail,flux/P0253.jpg
+P0254,flux,5,Mountain is reflected in the lake,5,recorded,rated,a mountain and its reflection in a lake,Outdoor Scenes,Fine-grained Detail,flux/P0254.jpg
+P0255,flux,5,Red sport motorcycle clearly shown,5,recorded,rated,a red sport bike,Vehicles,Simple Detail,flux/P0255.jpg
+P0256,flux,3,City intersection contains cars,5,recorded,rated,a city intersection without cars,Outdoor Scenes,Linguistic Structures,flux/P0256.jpg
+P0257,flux,5,Recognizable Triceratops,5,recorded,rated,a Triceratops,Animals,Basic,flux/P0257.jpg
+P0258,flux,5,Blue T-shirt with a dinosaur graphic,5,recorded,rated,a blue t-shirt with a dinosaur on it,Artifacts,Writing & Symbols,flux/P0258.jpg
+P0259,flux,4,Black cat contacts sparkling red ornament with its mouth,5,recorded,rated,A cat that has black fur bats a red Christmas ornament that has silver sparkles.,Animals,Linguistic Structures,flux/P0259.jpg
+P0260,flux,5,Bat perches with wings spread on baseball bat,5,recorded,rated,a bat landing on a baseball bat,Animals,Linguistic Structures,flux/P0260.jpg
+P0261,flux,5,TV clearly depicted,5,recorded,rated,a TV,Artifacts,Basic,flux/P0261.jpg
+P0262,flux,3,Books remain on the shelves,,needs_confirmation,rated,a bookshelf without any books on it,Artifacts,Linguistic Structures,flux/P0262.jpg
+P0263,flux,5,Peace symbol on black T-shirt,5,recorded,rated,a black t-shirt with the peace sign on it,Artifacts,Writing & Symbols,flux/P0263.jpg
+P0264,flux,5,Small tree covered with white blossoms,5,recorded,rated,a small tree covered in white blossoms,Produce & Plants,Simple Detail,flux/P0264.jpg
+P0265,flux,5,Two violins stand upright,5,recorded,rated,two violins standing up,Artifacts,Quantity,flux/P0265.jpg
+P0266,flux,5,Squirrel holds apple out toward bird,5,recorded,rated,A squirrel gives an apple to a bird,Animals,Linguistic Structures,flux/P0266.jpg
+P0267,flux,5,Grand piano beside tennis net,5,recorded,rated,a grand piano next to the net of a tennis court,Outdoor Scenes,Imagination,flux/P0267.jpg
+P0268,flux,5,Flag clearly depicted,5,recorded,rated,a flag,Artifacts,Basic,flux/P0268.jpg
+P0269,flux,5,Throw rug lies on stone tiles,5,recorded,rated,a throw rug on a stone floor,Artifacts,Simple Detail,flux/P0269.jpg
+P0270,flux,5,Shirt reads ANKH,5,recorded,rated,a t-shirt with 'ANKH' written on it,Artifacts,Writing & Symbols,flux/P0270.jpg
+P0271,flux,3,"Glasses, pearls and phone match, man is visible",5,recorded,rated,an invisible man wearing horn-rimmed glasses and a pearl bead necklase while looking at his phone,People,Complex,flux/P0271.jpg
+P0272,flux,5,Robot clearly depicted,5,recorded,rated,a robot,Artifacts,Basic,flux/P0272.jpg
+P0273,flux,3,Metallic blue sphere sits inside the yellow felt box,3,recorded,rated,a metallic blue sphere to the left of a yellow box made of felt,Illustrations,Properties & Positioning,flux/P0273.jpg
+P0274,flux,3,Cat is shown playing chess rather than checkers,5,recorded,rated,a cat playing checkers,Animals,Imagination,flux/P0274.jpg
+P0275,flux,5,Two uniformed mantises fight midair at waterfall,5,recorded,rated,"A close-up of two mantis wearing karate uniforms and fighting, jumping over a waterfall.",Animals,Perspective,flux/P0275.jpg
+P0276,flux,5,Both shoes rest on the tennis racket,5,recorded,rated,a pair of shoes on a tennis racquet,Artifacts,Fine-grained Detail,flux/P0276.jpg
+P0277,flux,5,Exactly four wine bottles,5,recorded,rated,four wine bottles,Artifacts,Quantity,flux/P0277.jpg
+P0278,flux,3,"Three chairs, with both material types but wrong counts",2,recorded,rated,two wooden chairs and three metal chairs,Artifacts,Quantity,flux/P0278.jpg
+P0279,flux,5,Eiffel Tower clearly stands in a desert,5,recorded,rated,the Eiffel Tower in a desert,World Knowledge,Fine-grained Detail,flux/P0279.jpg
+P0280,flux,5,Two uniformed beetles appear to fight midair by a waterfall,5,recorded,rated,"A close-up of two beetles wearing karate uniforms and fighting, jumping over a waterfall.",Animals,Perspective,flux/P0280.jpg
+P0281,flux,4,"Engraved vase is left of flowers, with an extra flower arrangement",3,recorded,rated,A photo of a Persian Metal Engraving vase sitting to the left of a bunch of orange flowers.,World Knowledge,Properties & Positioning,flux/P0281.jpg
+P0282,flux,3,Closet contains hanging clothes,2,recorded,rated,a closet without clothes,Artifacts,Linguistic Structures,flux/P0282.jpg
+P0283,flux,3,"Horse and barn are shown, but horse remains upright",5,recorded,rated,The horse raced past the barn fell,Animals,Linguistic Structures,flux/P0283.jpg
+P0284,flux,4,"Blue Ford approaches a mountain curve, mostly front-on",5,recorded,rated,Three-quarters front view of a blue 1977 Ford F-150 coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,flux/P0284.jpg
+P0285,flux,4,"Both socks show cats, with slightly different patterns",5,recorded,rated,a pair of matching socks with cute cats on them,Artifacts,Quantity,flux/P0285.jpg
+P0286,flux,5,Squirrel in studded jacket performs on lily pad,5,recorded,rated,A punk rock squirrel in a studded leather jacket shouting into a microphone while standing on a lily pad,Animals,Fine-grained Detail,flux/P0286.jpg
+P0287,flux,5,"Abstract painting uses blue, red and black",5,recorded,rated,"an abstract painting with blue, red and black",Arts,Style & Format,flux/P0287.jpg
+P0288,flux,5,Several lily pads with no visible frogs,5,recorded,rated,several lily pads without frogs,Produce & Plants,Linguistic Structures,flux/P0288.jpg
+P0289,flux,5,Multiple glasses sit on a table,5,recorded,rated,a collection of glasses is sitting on a table,Artifacts,Fine-grained Detail,flux/P0289.jpg
+P0290,flux,5,Red train travels along sandy beach,5,recorded,rated,a red train is coming down the beach,Vehicles,Imagination,flux/P0290.jpg
+P0291,flux,5,Exactly two red balls,5,recorded,rated,two red balls,Artifacts,Quantity,flux/P0291.jpg
+P0292,flux,5,Recognizable map of Italy,5,recorded,rated,a map of Italy,World Knowledge,Style & Format,flux/P0292.jpg
+P0293,flux,5,Book cover prominently shown,5,recorded,rated,a book cover,Illustrations,Basic,flux/P0293.jpg
+P0294,flux,4,"Sunrise and illustrated city shown, Austin is unclear",5,recorded,rated,Downtown Austin at sunrise. detailed ink wash.,World Knowledge,Style & Format,flux/P0294.jpg
+P0295,flux,5,Close-up of an old-fashioned cocktail,3,recorded,rated,a close-up of an old-fashioned cocktail,Food & Beverage,Perspective,flux/P0295.jpg
+P0296,flux,3,Arrow is above squirrel but is apparently unheld,5,recorded,rated,a photograph of a squirrel holding an arrow above its head and holding a longbow in its left hand,Animals,Complex,flux/P0296.jpg
+P0297,flux,2,"Panda emojis present, but grid and expressions differ",2,recorded,rated,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like pandas. All of the pandas are wearing colorful sunglasses.",Illustrations,Complex,flux/P0297.jpg
+P0298,flux,5,Soup bowl contains a knitted monster figure,5,recorded,rated,A bowl of soup that looks like a monster knitted out of wool,Food & Beverage,Imagination,flux/P0298.jpg
+P0299,flux,5,Orange and black yin-yang design with tiger heads,5,recorded,rated,a black and orange yin-yang symbol with tiger's heads instead of circles,Illustrations,Complex,flux/P0299.jpg
+P0300,flux,5,Blue dragonfly is on a daffodil,5,recorded,rated,a close-up of a blue dragonfly on a daffodil,Animals,Perspective,flux/P0300.jpg
+P0301,flux,5,Badger sniffs yellow rose by tree with waterfall behind,,not_dictated,rated,A richly textured oil painting of a young badger delicately sniffing a yellow rose next to a tree trunk. A small waterfall can be seen in the background.,Arts,Complex,flux/P0301.jpg
+P0302,flux,2,"Shapes and dark background shown, both counts are wrong",,not_dictated,rated,ten triangles and five squares on a black background,Illustrations,Quantity,flux/P0302.jpg
+P0303,flux,5,Yellow sticky note reads BUY MILK,,not_dictated,rated,a yellow sticky note with 'BUY MILK' written on it,Artifacts,Writing & Symbols,flux/P0303.jpg
+P0304,flux,2,Sign repeats GRASS and omits OFF,,not_dictated,rated,the words 'KEEP OFF THE GRASS',Illustrations,Writing & Symbols,flux/P0304.jpg
+P0305,flux,5,Horse is in a forest,,not_dictated,rated,a horse in a forest,Animals,Simple Detail,flux/P0305.jpg
+P0306,flux,3,Convertible shows three visible people,,not_dictated,rated,four people riding in a convertible car,People,Quantity,flux/P0306.jpg
+P0307,flux,5,Four people pose by the Grand Canyon,,not_dictated,rated,a family of four posing at the Grand Canyon,People,Quantity,flux/P0307.jpg
+P0308,flux,5,Portrait clearly shows an elderly man,,not_dictated,rated,a portrait of an old man,People,Basic,flux/P0308.jpg
+P0309,flux,5,Corgi head is prominently visible,,not_dictated,rated,a corgi’s head,Animals,Perspective,flux/P0309.jpg
+P0310,flux,5,Two-finger peace gesture clearly depicts idea,,not_dictated,rated,peace,Abstract,Basic,flux/P0310.jpg
+P0311,flux,5,Wooden post is in foreground,,not_dictated,rated,a wooden post,Artifacts,Basic,flux/P0311.jpg
+P0312,flux,4,"Station and moon are visible, but they do not overlap",,not_dictated,rated,the International Space Station flying in front of the moon,World Knowledge,Fine-grained Detail,flux/P0312.jpg
+P0313,flux,4,"Green armchair is avocado-like, pit shape is weak",,not_dictated,rated,an armchair in the shape of an avocado,Artifacts,Style & Format,flux/P0313.jpg
+P0314,flux,5,Airplane lifts directly above runway,,not_dictated,rated,an airplane taking off of a runway,Vehicles,Simple Detail,flux/P0314.jpg
+P0315,flux,5,Pig face clearly shown,,not_dictated,rated,a pig face,Animals,Perspective,flux/P0315.jpg
+P0316,flux,5,Tree is rooted in the middle of intersection,,not_dictated,rated,a tree growing out of the middle of an intersection,Outdoor Scenes,Fine-grained Detail,flux/P0316.jpg
+P0317,flux,5,Exactly two cats,,not_dictated,rated,two cats,Animals,Quantity,flux/P0317.jpg
+P0318,flux,3,Five people pose in front of house,,not_dictated,rated,a family of four posing in front of a house,People,Quantity,flux/P0318.jpg
+P0319,flux,5,Headphones rest on a guitar,,not_dictated,rated,a pair of headphones on a guitar,Artifacts,Fine-grained Detail,flux/P0319.jpg
+P0320,flux,5,Glowing doorway opens through dark stylized landscape,,not_dictated,rated,"the door of knowing, a portal brightly opening the way through darkness. abstract anime landscape oil painting.",Arts,Style & Format,flux/P0320.jpg
+P0321,flux,5,One coffee has a heart and the other stars,,not_dictated,rated,"Two cups of coffee, one with latte art of a heart. The other has latte art of stars.",Food & Beverage,Writing & Symbols,flux/P0321.jpg
+P0322,flux,4,Dalí-like face has visible machinery on one side,,not_dictated,rated,Salvador Dalí with a robotic half face,People,Imagination,flux/P0322.jpg
+P0323,flux,5,Cat sits on elephant-marked box,,not_dictated,rated,a cat sitting on a box with a drawing of an elephant on it,Animals,Writing & Symbols,flux/P0323.jpg
+P0324,flux,3,Three red balls instead of five,,not_dictated,rated,five red balls on a table,Artifacts,Quantity,flux/P0324.jpg
+P0325,flux,5,Formula One car clearly shown,,not_dictated,rated,an F1 race car,Vehicles,Basic,flux/P0325.jpg
+P0326,flux,5,Shiny metallic blue sphere,,not_dictated,rated,a blue metallic sphere,Illustrations,Basic,flux/P0326.jpg
+P0327,flux,2,"Plate and glass present, but both exclusions are contradicted",,not_dictated,rated,a plate that has no bananas on it. there is a glass without orange juice next to it.,Food & Beverage,Linguistic Structures,flux/P0327.jpg
+P0328,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,corgi pizza,Animals,Imagination,
+P0329,flux,5,White country-style house,,not_dictated,rated,a white country home,Outdoor Scenes,Simple Detail,flux/P0329.jpg
+P0330,flux,4,"City, wheel and pyramid island shown, Statue of Liberty unclear",,not_dictated,rated,"Aerial view of downtown Manhattan, but with Millennium Wheel next to the Statue of Liberty. The Great Pyramid is on a sandy island near the buildings.",World Knowledge,Perspective,flux/P0330.jpg
+P0331,flux,3,Bench has cats on it,,not_dictated,rated,a bench without any cats on it,Artifacts,Linguistic Structures,flux/P0331.jpg
+P0332,flux,5,Nested squares transition from yellow to orange,,not_dictated,rated,concentric squares fading from yellow on the outside to deep orange on the inside,Illustrations,Properties & Positioning,flux/P0332.jpg
+P0333,flux,4,"Yellow Ford and mountain setting match, angle is front-on",,not_dictated,rated,Three-quarters front view of a yellow 2017 Ford F-150 coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,flux/P0333.jpg
+P0334,flux,5,Horse runs across a grassy field,,not_dictated,rated,a horse running in a field,Animals,Simple Detail,flux/P0334.jpg
+P0335,flux,5,Pig face drawing has an eyepatch,,not_dictated,rated,a drawing of a pig face with an eye patch,Illustrations,Style & Format,flux/P0335.jpg
+P0336,flux,5,Older man appears to operate a boat,,not_dictated,rated,The old man the boat.,People,Linguistic Structures,flux/P0336.jpg
+P0337,flux,5,Red cube is directly above blue cube,,not_dictated,rated,a red cube on top of a blue cube,Illustrations,Properties & Positioning,flux/P0337.jpg
+P0338,flux,4,"Treble clef dominates, with tiny music notes around it",,not_dictated,rated,a musical note,Illustrations,Basic,flux/P0338.jpg
+P0339,flux,3,Pirate ship appears in front of moon rather than landing on it,,not_dictated,rated,a pirate ship landing on the moon,Vehicles,Imagination,flux/P0339.jpg
+P0340,flux,4,"Highway scene shown, exact route number is illegible",,not_dictated,rated,U.S. 101,World Knowledge,Basic,flux/P0340.jpg
+P0341,flux,5,Ship rests on the seabed,,not_dictated,rated,a sunken ship at the bottom of the ocean,Vehicles,Fine-grained Detail,flux/P0341.jpg
+P0342,flux,5,Exactly two chairs,,not_dictated,rated,two chairs,Artifacts,Quantity,flux/P0342.jpg
+P0343,flux,5,Abstract painting clearly evokes waterfall,,not_dictated,rated,an abstract painting of a waterfall,Arts,Style & Format,flux/P0343.jpg
+P0344,flux,5,Sweatshirt reads Batch Norm,,not_dictated,rated,a sweatshirt with 'Batch Norm' written on it,Artifacts,Writing & Symbols,flux/P0344.jpg
+P0345,flux,4,"Broth and chicken-like pieces shown, noodles are unclear",,not_dictated,rated,A bowl of Chicken Pho,Food & Beverage,Simple Detail,flux/P0345.jpg
+P0346,flux,3,Refrigerator is clearly visible in kitchen,,not_dictated,rated,a kitchen without a refrigerator,Indoor Scenes,Linguistic Structures,flux/P0346.jpg
+P0347,flux,4,"Boy and tiger in comic style, with little narrative",,not_dictated,rated,a comic about a boy and a tiger,People,Style & Format,flux/P0347.jpg
+P0348,flux,5,Toy car sits in front of teddy bear,,not_dictated,rated,a toy car in front of a teddy bear,Artifacts,Fine-grained Detail,flux/P0348.jpg
+P0349,flux,5,Judge addresses person facing the bench,,not_dictated,rated,a judge delivering a sentence to the defendant,People,Fine-grained Detail,flux/P0349.jpg
+P0350,flux,5,Mona Lisa hangs on a white wall,,not_dictated,rated,a painting of the mona lisa on a white wall,World Knowledge,Complex,flux/P0350.jpg
+P0351,flux,2,Ball types and counts are both incomplete,,not_dictated,rated,two baseballs to the left of three tennis balls,Artifacts,Quantity,flux/P0351.jpg
+P0352,flux,5,Classroom is visibly empty,,not_dictated,rated,a classroom without any students,People,Linguistic Structures,flux/P0352.jpg
+P0353,flux,5,Cash is piled on stone tiles,,not_dictated,rated,a pile of cash on a stone floor,Artifacts,Quantity,flux/P0353.jpg
+P0354,flux,5,Two cats posed with research materials,,not_dictated,rated,two cats doing research,Animals,Imagination,flux/P0354.jpg
+P0355,flux,5,Large white yacht in rough sea,,not_dictated,rated,a large white yacht tossed about in a stormy sea,Vehicles,Fine-grained Detail,flux/P0355.jpg
+P0356,flux,5,Skyscraper drawn as a sketch,,not_dictated,rated,a sketch of a skyscraper,Illustrations,Style & Format,flux/P0356.jpg
+P0357,flux,5,Walnut interior shown in section,,not_dictated,rated,a cross-section view of a walnut,Produce & Plants,Perspective,flux/P0357.jpg
+P0358,flux,5,"Panda, horse, book, hat, flowers, PEACE and grass are visible",,not_dictated,rated,"A high-contrast photo of a panda riding a horse. The panda is wearing a wizard hat and is reading a book. The horse is standing on a street against a gray concrete wall. Colorful flowers and the word ""PEACE"" are painted on the wall. Green grass grows from cracks in the street.",Animals,Complex,flux/P0358.jpg
+P0359,flux,5,Wall clock clearly shown,,not_dictated,rated,a clock,Artifacts,Basic,flux/P0359.jpg
+P0360,flux,4,"Three small yellow boxes appear, two on the front face",,not_dictated,rated,a large blue box with three small yellow boxes on it,Illustrations,Properties & Positioning,flux/P0360.jpg
+P0361,flux,5,Funny dog graffiti on street wall,,not_dictated,rated,graffiti of a funny dog on a street wall,Illustrations,Style & Format,flux/P0361.jpg
+P0362,flux,4,"Tiger funnel and cubist buildings shown, impact is unclear",,not_dictated,rated,A tornado made of tigers crashing into a skyscraper. painting in the style of abstract cubism.,Arts,Imagination,flux/P0362.jpg
+P0363,flux,5,Ladder clearly shown,,not_dictated,rated,a ladder,Artifacts,Basic,flux/P0363.jpg
+P0364,flux,3,Balls merge into one form instead of three separate balls,,not_dictated,rated,two beat-up baseballs on either side of a yellow basketball,Artifacts,Quantity,flux/P0364.jpg
+P0365,flux,5,Tan-skinned woman in yellow shirt and blue jeans,,not_dictated,rated,a woman with tan skin in blue jeans and yellow shirt,People,Fine-grained Detail,flux/P0365.jpg
+P0366,flux,5,Hedgehog uses a calculator,,not_dictated,rated,a hedgehog using a calculator,Animals,Imagination,flux/P0366.jpg
+P0367,flux,4,"Vietnam outline and bay shown, precise annotation is unclear",,not_dictated,rated,A Vietnam map showing Ha Long Bay,World Knowledge,Fine-grained Detail,flux/P0367.jpg
+P0368,flux,4,"Rabbits and American Gothic composition match, some clothing differs",,not_dictated,rated,"An oil painting of two rabbits in the style of American Gothic, wearing the same clothes as in the original.",Arts,Complex,flux/P0368.jpg
+P0369,flux,5,GIGGLE is readable above white paint on brick,,not_dictated,rated,"""G I G G L E"" painted in thick colorful lettering as graffiti on a faded red brick wall with a splotch of exploding white paint.",Illustrations,Writing & Symbols,flux/P0369.jpg
+P0370,flux,4,"Dog and cat are at the chair, dog posture unclear",,not_dictated,rated,A black dog sitting on a wooden chair. A white cat with black ears is standing up with its paws on the chair.,Animals,Complex,flux/P0370.jpg
+P0371,flux,5,"Red pandas, subway seats, newspaper and jungle are visible",,not_dictated,rated,A photograph of the inside of a subway train. There are red pandas sitting on the seats. One of them is reading a newspaper. The window shows the jungle in the background.,Vehicles,Complex,flux/P0371.jpg
+P0372,flux,4,"Overlapping blue, red and near-white square shapes",,not_dictated,rated,"an abstract painting of three squares in blue, red and white",Arts,Style & Format,flux/P0372.jpg
+P0373,flux,5,TV rests on horse,,not_dictated,rated,a TV on a horse,Artifacts,Imagination,flux/P0373.jpg
+P0374,flux,5,Dragon burns a castle with its breath,,not_dictated,rated,a dragon breathing fire on a castle,Animals,Fine-grained Detail,flux/P0374.jpg
+P0375,flux,4,Family-like scene offers a plausible symbolic interpretation,,not_dictated,rated,meaning of life,Abstract,Basic,flux/P0375.jpg
+P0376,flux,5,T-shirt reads World's Best Brother,,not_dictated,rated,world's best brother t-shirt,Artifacts,Writing & Symbols,flux/P0376.jpg
+P0377,flux,5,Robot stands at stove in kitchen,,not_dictated,rated,a robot cooking in the kitchen,Indoor Scenes,Simple Detail,flux/P0377.jpg
+P0378,flux,2,"White background and related wording, but phrase is heavily garbled",,not_dictated,rated,the saying 'do unto others as they would do unto you' written on a white background,Artifacts,Writing & Symbols,flux/P0378.jpg
+P0379,flux,4,"Blue pyramid and red plastic box stacked, wood is unclear",,not_dictated,rated,a blue wooden pyramid on top of a red plastic box,Illustrations,Properties & Positioning,flux/P0379.jpg
+P0380,flux,5,Rat lifts weights in a gym photo,,not_dictated,rated,A high resolution photo of a rat working out in a gym.,Animals,Imagination,flux/P0380.jpg
+P0381,flux,5,Yellow diamond-shaped sign,,not_dictated,rated,a yellow diamond-shaped sign,Artifacts,Simple Detail,flux/P0381.jpg
+P0382,flux,5,"Corgi art, couch, round table and vase all present",,not_dictated,rated,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table,Indoor Scenes,Complex,flux/P0382.jpg
+P0383,flux,2,"Elephant visible, but tuba and playing action are unclear",,not_dictated,rated,an elephant using its trunk to blow into a tuba,Animals,Fine-grained Detail,flux/P0383.jpg
+P0384,flux,2,Wrapper is present and carries the word instead of the bar,,not_dictated,rated,"A bar of chocolate without a wrapper that has the word ""WRAPPER"" printed on it.",Artifacts,Writing & Symbols,flux/P0384.jpg
+P0385,flux,4,"Capybara in field, framing is wider than extreme close-up",,not_dictated,rated,an extreme close-up view of a capybara sitting in a field,Animals,Perspective,flux/P0385.jpg
+P0386,flux,5,Three people look down from a rooftop,,not_dictated,rated,overhead view of three people looking down at the street from the top of a tall building,People,Perspective,flux/P0386.jpg
+P0387,flux,3,Branches resemble antlers while arms remain human,,not_dictated,rated,a person with arms like a tree branch,People,Imagination,flux/P0387.jpg
+P0388,flux,3,Concert crowd is visible in foreground,,not_dictated,rated,a concert without any fans,People,Linguistic Structures,flux/P0388.jpg
+P0389,flux,5,Two red balls on a tabletop,,not_dictated,rated,two red balls on a table,Artifacts,Quantity,flux/P0389.jpg
+P0390,flux,5,"Horses, carriage, lunar ground, monuments and Earth are shown",,not_dictated,rated,"Horses pulling a carriage on the moon's surface, with the Statue of Liberty and Great Pyramid in the background. The Planet Earth can be seen in the sky.",World Knowledge,Complex,flux/P0390.jpg
+P0391,flux,4,Recognizable Great Wall but resembles an illustration over a diagram,,not_dictated,rated,a diagram of the Great Wall,World Knowledge,Style & Format,flux/P0391.jpg
+P0392,flux,5,Two cups show princess and frog designs,,not_dictated,rated,"Two cups of coffee, one with latte art of a lovely princess. The other has latte art of a frog.",Food & Beverage,Writing & Symbols,flux/P0392.jpg
+P0393,flux,3,Boat and reflection match but text is incomplete,,not_dictated,rated,"The saying ""BE EXCELLENT TO EACH OTHER"" written in faded paint on the hull of an old wooden boat and reflected in the water. Wide-angle lens.",Illustrations,Writing & Symbols,flux/P0393.jpg
+P0394,flux,5,Man stands beneath a tree,,not_dictated,rated,a man standing under a tree,People,Simple Detail,flux/P0394.jpg
+P0395,flux,4,Rabbit checks watch; gecko lacks a distinct watch,,not_dictated,rated,"A rabbit checks its watch, and so does a gecko.",Animals,Linguistic Structures,flux/P0395.jpg
+P0396,flux,3,"Chip-like castle and salsa shown, walking burritos absent",,not_dictated,rated,"A castle made of tortilla chips, in a river made of salsa. There are tiny burritos walking around the castle",Food & Beverage,Imagination,flux/P0396.jpg
+P0397,flux,5,Clear sunset at the beach,,not_dictated,rated,The sunset on the beach is wonderful,Outdoor Scenes,Simple Detail,flux/P0397.jpg
+P0398,flux,5,Speaker holds volleyball while wearing soccer jersey,,not_dictated,rated,a politician wearing a soccer jersey and holding a volleyball while giving a speech on a stage,People,Imagination,flux/P0398.jpg
+P0399,flux,3,Chicken is in gym but standing still,,not_dictated,rated,A high resolution photo of a chicken working out in a gym.,Animals,Imagination,flux/P0399.jpg
+P0400,flux,3,"Green square and white background shown, blue circle missing",,not_dictated,rated,a white background with a large blue circle and a small green square,Illustrations,Properties & Positioning,flux/P0400.jpg
+P0401,flux,5,Armchair clearly shown,,not_dictated,rated,an armchair,Artifacts,Basic,flux/P0401.jpg
+P0402,flux,3,Raft remains afloat or only partly submerged,,not_dictated,rated,The raft floated down the river sank.,Vehicles,Linguistic Structures,flux/P0402.jpg
+P0403,flux,3,Marina has many boats,,not_dictated,rated,a marina without any boats in it,Outdoor Scenes,Linguistic Structures,flux/P0403.jpg
+P0404,flux,5,Crowd visibly watches fireworks,,not_dictated,rated,a crowd of people watching fireworks,People,Quantity,flux/P0404.jpg
+P0405,flux,3,"Soup is foregrounded, monster is painted separately",,not_dictated,rated,A bowl of soup that looks like a monster spray-painted on a wall,Food & Beverage,Imagination,flux/P0405.jpg
+P0406,flux,5,"Detailed doll with feathers, white dress and brown boots",,not_dictated,rated,a kachina doll with feathers on its head and wearing a white dress and brown boots.,World Knowledge,Fine-grained Detail,flux/P0406.jpg
+P0407,flux,4,Green canyon sign is close but repeats VERY,,not_dictated,rated,"A green sign that says ""Very Deep Learning"" and is at the edge of the Grand Canyon.",World Knowledge,Writing & Symbols,flux/P0407.jpg
+P0408,flux,5,Suited man with sunglasses in pop-art palette,,not_dictated,rated,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style",People,Style & Format,flux/P0408.jpg
+P0409,flux,4,"Raccoon and props match, distinct pointillism is limited",,not_dictated,rated,"A raccoon wearing formal clothes, wearing a tophat and holding a cane. The raccoon is holding a garbage bag. Oil painting in the style of pointilism.",Arts,Complex,flux/P0409.jpg
+P0410,flux,5,Formula One racing car,,not_dictated,rated,an F1,Vehicles,Basic,flux/P0410.jpg
+P0411,flux,5,Large blue ball is stuck in hoop,,not_dictated,rated,a basketball hoop with a large blue ball stuck in it,Outdoor Scenes,Simple Detail,flux/P0411.jpg
+P0412,flux,5,London Eye viewed across the Thames,,not_dictated,rated,a view of the Milllenium Wheel from the Thames,World Knowledge,Perspective,flux/P0412.jpg
+P0413,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a boy sitting on the shoulders of a woman who is wearing an elegant dress,People,Complex,
+P0414,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a large yellow triangle above a green square and red rectangle,Illustrations,Properties & Positioning,
+P0415,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,The Oriental Pearl in Chinese painting,World Knowledge,Style & Format,
+P0416,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,an avocado on a table,Produce & Plants,Simple Detail,
+P0417,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,"Two cups of coffee, one with latte art of yin yang symbol. The other has latte art of a heart.",Food & Beverage,Writing & Symbols,
+P0418,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a girl riding an ostrich,People,Fine-grained Detail,
+P0419,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,An alien octopus floats through a portal reading a newspaper. DSLR photo.,Animals,Imagination,
+P0420,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,Jupiter rises on the horizon.,Outdoor Scenes,Perspective,
+P0421,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,three violins lying on the floor,Indoor Scenes,Quantity,
+P0422,flux,3,"Animals and check visible, but amount is wrong",,not_dictated,rated,"a grumpy porcupine handing a check for $10,000 to a smiling peacock",Animals,Writing & Symbols,flux/P0422.jpg
+P0423,flux,5,Fiddle and basketball sit on ping pong table,,not_dictated,rated,a photograph of a fiddle next to a basketball on a ping pong table,Artifacts,Complex,flux/P0423.jpg
+P0424,flux,4,"Outfit, statue and moon match, Los Angeles identity unclear",,not_dictated,rated,"a portrait of a statue of the Egyptian god Anubis wearing aviator goggles, white t-shirt and leather jacket. A full moon over the city of Los Angeles is in the background at night.",World Knowledge,Complex,flux/P0424.jpg
+P0425,flux,5,Room has two chairs with a painting,,not_dictated,rated,a room with two chairs and a painting,Indoor Scenes,Simple Detail,flux/P0425.jpg
+P0426,flux,4,"Sydney landmarks and sunrise are present, ink wash is approximate",,not_dictated,rated,Downtown Sydney at sunrise. detailed ink wash.,World Knowledge,Style & Format,flux/P0426.jpg
+P0427,flux,3,Dinosaur among ferns lacks recognizable Stegosaurus anatomy,,not_dictated,rated,a Stegasaurus eating ferns,Animals,Fine-grained Detail,flux/P0427.jpg
+P0428,flux,5,Pile of small toy cars,,not_dictated,rated,a pile of toy cars,Artifacts,Quantity,flux/P0428.jpg
+P0429,flux,1,Night street lacks a clear depiction of inertia,,not_dictated,rated,inertia,Abstract,Basic,flux/P0429.jpg
+P0430,flux,5,Two pianos next to each other,,not_dictated,rated,two pianos next to each other,Indoor Scenes,Quantity,flux/P0430.jpg
+P0431,flux,3,Three narrow stripes visible on a more complex design,,not_dictated,rated,a flag with three vertical stripes,Illustrations,Writing & Symbols,flux/P0431.jpg
+P0432,flux,5,Owl group reads as a family,,not_dictated,rated,an owl family,Animals,Quantity,flux/P0432.jpg
+P0433,flux,4,"Laughing mouse and threatened cat visible, weight text unclear",,not_dictated,rated,a brown mouse laughing at a gray cat because a 16 ton weight is about to fall on its head,Animals,Linguistic Structures,flux/P0433.jpg
+P0434,flux,3,Sculpture remains on the shelf,,not_dictated,rated,The sculpture rolled off the shelf because it wasn't anchored,Artifacts,Linguistic Structures,flux/P0434.jpg
+P0435,flux,5,"Three vertical blue, white and red stripes",,not_dictated,rated,"a flag with three vertical stripes that are blue, white and red",Illustrations,Writing & Symbols,flux/P0435.jpg
+P0436,flux,5,Cat licks a ball decorated with the Eiffel Tower,,not_dictated,rated,a cat licking a large felt ball with a drawing of the Eiffel Tower on it,World Knowledge,Complex,flux/P0436.jpg
+P0437,flux,4,"Dog, squirrel and apple shown, transfer direction is unclear",,not_dictated,rated,"To a squirrel, a dog gives an apple.",Animals,Linguistic Structures,flux/P0437.jpg
+P0438,flux,4,"Frogs read newspapers on subway seats, river is faint",,not_dictated,rated,A photograph of the inside of a subway train. There are frogs sitting on the seats. One of them is reading a newspaper. The window shows the river in the background.,Vehicles,Complex,flux/P0438.jpg
+P0439,flux,4,"Robot, 42, car and sunset appear, framing is tight",,not_dictated,rated,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.,Illustrations,Perspective,flux/P0439.jpg
+P0440,flux,5,Cat face is centered in flower,,not_dictated,rated,a flower with a cat's face in the middle,Produce & Plants,Imagination,flux/P0440.jpg
+P0441,flux,5,Subway interior has no visible cows,,not_dictated,rated,a subway train with no cows in it,Vehicles,Linguistic Structures,flux/P0441.jpg
+P0442,flux,4,"Vietnam region shown, national outline and labels are indistinct",,not_dictated,rated,A Vietnam map,World Knowledge,Basic,flux/P0442.jpg
+P0443,flux,5,Rotary-style phone beside a modern laptop,,not_dictated,rated,an old-fashioned phone next to a sleek laptop,Artifacts,Fine-grained Detail,flux/P0443.jpg
+P0444,flux,5,Sketch shows a camel by a stream,,not_dictated,rated,a sketch of a camel next to a stream,Illustrations,Style & Format,flux/P0444.jpg
+P0445,flux,5,Yellow tiger with dark blue stripes,,not_dictated,rated,a yellow tiger with blue stripes,Animals,Imagination,flux/P0445.jpg
+P0446,flux,4,"Yellow Porsche on mountain curve, almost front-on",,not_dictated,rated,Three-quarters front view of a yellow 2017 Porsche 911 coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,flux/P0446.jpg
+P0447,flux,5,Hamster wears orange beanie and holds correctly worded sign,,not_dictated,rated,"A high contrast portrait photo of a fluffy hamster wearing an orange beanie and sunglasses holding a sign that says ""Let's PAINT!""",Animals,Writing & Symbols,flux/P0447.jpg
+P0448,flux,5,Ornate ring doorknocker,,not_dictated,rated,a doorknocker,Artifacts,Basic,flux/P0448.jpg
+P0449,flux,5,Night carnival viewed from above,,not_dictated,rated,an aerial photo of a carnival at night,Outdoor Scenes,Perspective,flux/P0449.jpg
+P0450,flux,4,"Giraffe and zebras in field, with extra zebras",,not_dictated,rated,view of a giraffe and a zebra in the middle of a field,Animals,Perspective,flux/P0450.jpg
+P0451,flux,4,"Stork shown with a violin and bow, playing pose awkward",,not_dictated,rated,a stork playing a violin,Animals,Imagination,flux/P0451.jpg
+P0452,flux,2,"Dog and bush are present, but green clothes are worn by dog",,not_dictated,rated,a black dog sitting between a bush and a pair of green pants standing up with nobody inside them,Animals,Linguistic Structures,flux/P0452.jpg
+P0453,flux,4,Plane and sky provide a plausible depiction of air,,not_dictated,rated,air,Abstract,Basic,flux/P0453.jpg
+P0454,flux,5,Red bus travels on road,,not_dictated,rated,A red bus is driving on the road,Vehicles,Simple Detail,flux/P0454.jpg
+P0455,flux,5,Panda uses blue paddle and ostrich uses red paddle,,not_dictated,rated,a panda bear playing ping pong using a blue paddle against an ostrich using a red paddle,Animals,Fine-grained Detail,flux/P0455.jpg
+P0456,flux,5,Central circular shape is clear,,not_dictated,rated,a circle,Illustrations,Basic,flux/P0456.jpg
+P0457,flux,5,Politician speaks from podium,,not_dictated,rated,a politician giving a speech at a podium,People,Fine-grained Detail,flux/P0457.jpg
+P0458,flux,3,"Opera House shape present, spacecraft identity is weak",,not_dictated,rated,a spaceship that looks like the Sydney Opera House,Vehicles,Imagination,flux/P0458.jpg
+P0459,flux,3,Giraffe and turtle motifs are separate rather than imitated,,not_dictated,rated,a giraffe imitating a turtle,Animals,Imagination,flux/P0459.jpg
+P0460,flux,5,Clearly cardboard spaceship,,not_dictated,rated,a cardboard spaceship,Vehicles,Style & Format,flux/P0460.jpg
+P0461,flux,4,"Outfit, staff, book and van present, viewpoint only partly matches",,not_dictated,rated,"A smiling sloth is wearing a leather jacket, a cowboy hat, a kilt and a bowtie. The sloth is holding a quarterstaff and a big book. The sloth is standing on grass a few feet in front of a shiny VW van with flowers painted on it. wide-angle lens from below.",World Knowledge,Perspective,flux/P0461.jpg
+P0462,flux,4,"Wind farm in field, exact count of ten is unclear",,not_dictated,rated,a field with ten massive modern windmills,Outdoor Scenes,Quantity,flux/P0462.jpg
+P0463,flux,5,"Visored racing robot, car and sunset city in comic style",,not_dictated,rated,A shiny robot wearing a race car suit and black visor stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. comic book illustration.,Illustrations,Imagination,flux/P0463.jpg
+P0464,flux,3,Man is at the door but gestures rather than knocking,,not_dictated,rated,a man banging on a door,People,Simple Detail,flux/P0464.jpg
+P0465,flux,4,"Dog and outfit match, board shows simple arithmetic",,not_dictated,rated,a cream-colored labradoodle wearing glasses and black beret teaching calculus at a blackboard,Animals,Complex,flux/P0465.jpg
+P0466,flux,5,Long-haired woman holds a visibly glowing bird,,not_dictated,rated,a woman with long hair next to a luminescent bird,People,Complex,flux/P0466.jpg
+P0467,flux,4,"Two dots left of red triangle, green appears as background",,not_dictated,rated,two small circles to the left of a red triangle that is on a green rectangle,Illustrations,Properties & Positioning,flux/P0467.jpg
+P0468,flux,5,Antique chest of drawers depicted,,not_dictated,rated,an antique chest,Artifacts,Simple Detail,flux/P0468.jpg
+P0469,flux,3,Fish has a large visible eye,,not_dictated,rated,a fish without eyes,Animals,Linguistic Structures,flux/P0469.jpg
+P0470,flux,4,"Jupiter is shown close up, eye or storm is subdued",,not_dictated,rated,a close-up of the eye of the planet Jupiter,Outdoor Scenes,Perspective,flux/P0470.jpg
+P0471,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a cat drinking a pint of beer,Animals,Imagination,
+P0472,flux,5,Man and woman appear in back of old pickup,,not_dictated,rated,a man and a woman standing in the back up an old pickup truck,People,Complex,flux/P0472.jpg
+P0473,flux,5,Five meerkats silhouetted by setting sun,,not_dictated,rated,a group of not more than five meerkats standing with the sun setting behind them,Animals,Quantity,flux/P0473.jpg
+P0474,flux,5,Eiffel Tower in a snow-covered scene,,not_dictated,rated,the Eiffel Tower in winter,World Knowledge,Fine-grained Detail,flux/P0474.jpg
+P0475,flux,3,Keyboard has visible letters,,not_dictated,rated,a laptop no letters on its keyboard,Artifacts,Linguistic Structures,flux/P0475.jpg
+P0476,flux,5,Red sphere sits on a yellow box,,not_dictated,rated,a red sphere on top of a yellow box,Illustrations,Properties & Positioning,flux/P0476.jpg
+P0477,flux,5,Margarita with lime and salt rim,,not_dictated,rated,a margarita,Food & Beverage,Basic,flux/P0477.jpg
+P0478,flux,5,Parade scene shows cars and onlookers waving,,not_dictated,rated,a parade with cars and people waving,People,Quantity,flux/P0478.jpg
+P0479,flux,3,London is under the moon rather than on its surface,,not_dictated,rated,the city of London on the moon,World Knowledge,Fine-grained Detail,flux/P0479.jpg
+P0480,flux,4,"Lakeside herd appears present, sauropod anatomy distant",,not_dictated,rated,a peaceful lakeside landscape with migrating herd of sauropods,Outdoor Scenes,Imagination,flux/P0480.jpg
+P0481,flux,5,Coffee maker clearly shown,,not_dictated,rated,a coffee maker,Artifacts,Basic,flux/P0481.jpg
+P0482,flux,4,"Surreal shore, creature, watch and ants shown, melting weak",,not_dictated,rated,"an oil surrealist painting of a dreamworld on a seashore where clocks and watches appear to be inexplicably limp and melting in the desolate landscape. a table on the left, with a golden watch swarmed by ants. a strange fleshy creature in the center of the painting",Arts,Complex,flux/P0482.jpg
+P0483,flux,3,"Ball impacts table, but has not clearly gone through",,not_dictated,rated,The large ball crashed right through the table because it was made of steel,Artifacts,Linguistic Structures,flux/P0483.jpg
+P0484,flux,5,Koi appears to fly in a blue sky,,not_dictated,rated,a koi fish flying in the sky,Animals,Imagination,flux/P0484.jpg
+P0485,flux,4,"Five bottles, but darker bottles are not visibly frosted",,not_dictated,rated,five frosted glass bottles,Artifacts,Quantity,flux/P0485.jpg
+P0486,flux,4,"Dark square on drawn sphere, crosshatching limited",,not_dictated,rated,a pen-and-ink crosshatched drawing of a sphere with dark square on it,Illustrations,Properties & Positioning,flux/P0486.jpg
+P0487,flux,5,Banana is partly peeled,,not_dictated,rated,a half-peeled banana,Produce & Plants,Simple Detail,flux/P0487.jpg
+P0488,flux,4,"Porcelain vase near chair legs, partly in front of seat",,not_dictated,rated,A photo of a Japanese Porcelain Imari vase on the ground below a wooden chair.,World Knowledge,Properties & Positioning,flux/P0488.jpg
+P0489,flux,5,"Tiger, conductor hat and yin-yang skateboard in crayon style",,not_dictated,rated,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. child's crayon drawing,Animals,Writing & Symbols,flux/P0489.jpg
+P0490,flux,5,Rocking chair stands next to tennis net,,not_dictated,rated,a rocking chair next to the net of a tennis court,Outdoor Scenes,Fine-grained Detail,flux/P0490.jpg
+P0491,flux,3,"Crown and yellow shuttle shirt shown, statue looks human",,not_dictated,rated,a portrait of a statue of anubis with a crown and wearing a yellow t-shirt that has a space shuttle drawn on it,World Knowledge,Complex,flux/P0491.jpg
+P0492,flux,3,"Court and animals present, both team counts are off",,not_dictated,rated,a basketball game between a team of four cats and a team of three dogs,Animals,Quantity,flux/P0492.jpg
+P0493,flux,4,"Paper contraption visible, chain reaction is unclear",,not_dictated,rated,A funny Rube Goldberg machine made out of paper,World Knowledge,Style & Format,flux/P0493.jpg
+P0494,flux,3,Only one runner crosses the finish line,,not_dictated,rated,two runners crossing the finish line together,People,Quantity,flux/P0494.jpg
+P0495,flux,3,"Raccoon and accessories mostly present, hieroglyphic style absent",,not_dictated,rated,"A raccoon wearing formal clothes, wearing a tophat and holding a cane. The raccoon is holding a garbage bag. Oil painting in the style of Egyptian tomp hieroglyphics.",Arts,Complex,flux/P0495.jpg
+P0496,flux,4,"Cat sits by railing, support appears to be a baluster",,not_dictated,rated,a cat sitting on a stairway railing,Animals,Fine-grained Detail,flux/P0496.jpg
+P0497,flux,5,Plasticine-like monster appears in the soup,,not_dictated,rated,A bowl of soup that looks like a monster made out of plasticine,Food & Beverage,Imagination,flux/P0497.jpg
+P0498,flux,5,Cat holds open newspaper,,not_dictated,rated,a cat reading a newspaper,Animals,Simple Detail,flux/P0498.jpg
+P0499,flux,5,Woman runs on a trail,,not_dictated,rated,a woman running on a trail,People,Simple Detail,flux/P0499.jpg
+P0500,flux,5,Handsaw rests on a table,,not_dictated,rated,a handsaw on a table,Artifacts,Simple Detail,flux/P0500.jpg
+P0501,flux,5,START appears in chalk on sidewalk,,not_dictated,rated,the word 'START' written in chalk on a sidewalk,Outdoor Scenes,Writing & Symbols,flux/P0501.jpg
+P0502,flux,3,Seven visible children instead of ten,,not_dictated,rated,ten children on a couch,People,Quantity,flux/P0502.jpg
+P0503,flux,5,Detailed charcoal-like Great Wall mountain sketch,,not_dictated,rated,A section of the Great Wall in the mountains. detailed charcoal sketch.,World Knowledge,Style & Format,flux/P0503.jpg
+P0504,flux,3.5,Two wine bottles and two cans visible,,not_dictated,rated,two wine bottles and three beer cans,Artifacts,Quantity,flux/P0504.jpg
+P0505,flux,5,Hammer clearly shown,,not_dictated,rated,a hammer,Artifacts,Basic,flux/P0505.jpg
+P0506,flux,5,Musical notes appear on black T-shirt,,not_dictated,rated,a series of musical notes on a black t-shirt,Artifacts,Writing & Symbols,flux/P0506.jpg
+P0507,flux,5,Tornado clearly shown,,not_dictated,rated,a tornado,Outdoor Scenes,Basic,flux/P0507.jpg
+P0508,flux,3.5,"Green tuxedo-wearing alien matches, wording incomplete",,not_dictated,rated,"the saying ""BE EXCELLENT TO EACH OTHER"" on a rough wall with a graffiti image of a green alien wearing a tuxedo.",Outdoor Scenes,Writing & Symbols,flux/P0508.jpg
+P0509,flux,5,"Blue cow, red leaves, yellow fruit and white flowers present",,not_dictated,rated,a blue cow is standing next to a tree with red leaves and yellow fruit. the cow is standing in a field with white flowers. impressionistic painting.,Animals,Complex,flux/P0509.jpg
+P0510,flux,5,Robot prepares food,,not_dictated,rated,a robot cooking,Artifacts,Simple Detail,flux/P0510.jpg
+P0511,flux,5,Elephant silhouette overlaps full moon,,not_dictated,rated,the silhouette of an elephant on the full moon,Animals,Fine-grained Detail,flux/P0511.jpg
+P0512,flux,5,Recognizable kachina-style doll,,not_dictated,rated,a kachina doll,World Knowledge,Basic,flux/P0512.jpg
+P0513,flux,5,Tennis balls are scattered all over the court,,not_dictated,rated,a tennis court with tennis balls scattered all over it,Outdoor Scenes,Quantity,flux/P0513.jpg
+P0514,flux,5,Tiger clearly depicted,,not_dictated,rated,a tiger,Animals,Basic,flux/P0514.jpg
+P0515,flux,5,Wooden post stands in front of tall grass,,not_dictated,rated,a wooden post in front of a patch of tall grass,Outdoor Scenes,Writing & Symbols,flux/P0515.jpg
+P0516,flux,5,Bowl contains a cartoon dinosaur graphic,,not_dictated,rated,a bowl with a cartoon dinosaur on it,Artifacts,Writing & Symbols,flux/P0516.jpg
+P0517,flux,5,Round brown bin stands before brick wall,,not_dictated,rated,a circular brown trash bin in front of a brick wall,Artifacts,Properties & Positioning,flux/P0517.jpg
+P0518,flux,5,Sailing boat appears inside bulb against a galaxy,,not_dictated,rated,A photo of a light bulb in outer space traveling the galaxy with a sailing boat inside the light bulb.,Artifacts,Imagination,flux/P0518.jpg
+P0519,flux,3,More than two hands appear around basketball,,not_dictated,rated,the hands of a single person holding a basketball,People,Quantity,flux/P0519.jpg
+P0520,flux,5,Horned dinosaur resembles Styracosaurus,,not_dictated,rated,a Styracosaurus displaying its horns,Animals,Fine-grained Detail,flux/P0520.jpg
+P0521,flux,5,Glowing brain and circuitry effectively symbolize intelligence,,not_dictated,rated,intelligence,Abstract,Basic,flux/P0521.jpg
+P0522,flux,5,Owl family appears in a forest,,not_dictated,rated,an owl family in the forest,Animals,Simple Detail,flux/P0522.jpg
+P0523,flux,3,"Ladder and yellow wall match, but many rungs are present",,not_dictated,rated,view from below of a tall white ladder with just one rung leaning up against a yellow brick wall,Artifacts,Perspective,flux/P0523.jpg
+P0524,flux,3,"Child and elephant shown, pajamas and chase unclear",,not_dictated,rated,One morning I chased an elephant in my pajamas,People,Linguistic Structures,flux/P0524.jpg
+P0525,flux,3.5,"Blue hat and red mittens match, green and yellow garments differ",,not_dictated,rated,"a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants",Animals,Fine-grained Detail,flux/P0525.jpg
+P0526,flux,5,Cup visibly contains boba,,not_dictated,rated,a cup of boba,Food & Beverage,Basic,flux/P0526.jpg
+P0527,flux,5,Mug lettering reads mardefly,,not_dictated,rated,the word 'mardefly' on a coffee mug,Artifacts,Writing & Symbols,flux/P0527.jpg
+P0528,flux,4,"Cat up tree and dogs below, extra dog present",,not_dictated,rated,"The dog chased the cat, which ran up a tree. It waited at the bottom.",Animals,Linguistic Structures,flux/P0528.jpg
+P0529,flux,3,Green pepper is centered among several red peppers,,not_dictated,rated,a green pepper to the left of a red pepper,Food & Beverage,Properties & Positioning,flux/P0529.jpg
+P0530,flux,5,"Tiger, conductor hat and yin-yang skateboard in painted style",,not_dictated,rated,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. oil painting,Animals,Writing & Symbols,flux/P0530.jpg
+P0531,flux,5,Smiling cartoon car appears on the road,,not_dictated,rated,a cartoon of a happy car on the road,Vehicles,Style & Format,flux/P0531.jpg
+P0532,flux,5,Skier is clearly visible in thumbnail composition,,not_dictated,rated,a thumbnail image of a person skiing,People,Style & Format,flux/P0532.jpg
+P0533,flux,5,Old red truck parked next to an erupting geyser,,not_dictated,rated,an old red truck parked by the geyser Old Faithful,World Knowledge,Fine-grained Detail,flux/P0533.jpg
+P0534,flux,5,Handsaw is drawn in line art,,not_dictated,rated,a drawing of a handsaw,Illustrations,Style & Format,flux/P0534.jpg
+P0535,flux,5,Gingerbread man clearly shown,,not_dictated,rated,a thumbnail image of a gingerbread man,Illustrations,Style & Format,flux/P0535.jpg
+P0536,flux,5,Pair of brown suede-like shoes,,not_dictated,rated,a pair of brown suede shoes,Artifacts,Quantity,flux/P0536.jpg
+P0537,flux,4.5,"Comic tiger and hat match, symbol is partly obscured",,not_dictated,rated,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. comic book illustration,Animals,Writing & Symbols,flux/P0537.jpg
+P0538,flux,3,Geyser section diagram has lava-like interior and unclear labels,,not_dictated,rated,a diagram of how the geyser Old Faithful works,World Knowledge,Style & Format,flux/P0538.jpg
+P0539,flux,5,Storefront visibly displays AwesomePurchase,,not_dictated,rated,a store front with 'AwesomePurchase' written on it,Outdoor Scenes,Writing & Symbols,flux/P0539.jpg
+P0540,flux,5,Pho bowl is topped with bean sprouts,,not_dictated,rated,A bowl of Pho served with bean sprouts on top,Food & Beverage,Fine-grained Detail,flux/P0540.jpg
+P0541,flux,4.5,"Hat and marked skateboard match, photographic look is mixed",,not_dictated,rated,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. photograph,Animals,Writing & Symbols,flux/P0541.jpg
+P0542,flux,4.5,"Both landmarks and swirling night sky match, view is wide",,not_dictated,rated,"A close-up high-contrast photo of Sydney Opera House sitting next to Eiffel tower, under a blue night sky of roiling energy, exploding yellow stars, and radiating swirls of blue",World Knowledge,Complex,flux/P0542.jpg
+P0543,flux,3,Two red flowers but more than three white flowers,,not_dictated,rated,two red flowers and three white flowers,Produce & Plants,Quantity,flux/P0543.jpg
+P0544,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,cash on a stone floor,Artifacts,Simple Detail,
+P0545,flux,3,"Digestive tract diagram is recognizable, labels are largely garbled",,not_dictated,rated,a diagram of the human digestive system,Illustrations,Style & Format,flux/P0545.jpg
+P0546,flux,5,"Subway raccoons, newspaper and city window match",,not_dictated,rated,A photograph of the inside of a subway train. There are raccoons sitting on the seats. One of them is reading a newspaper. The window shows the city in the background.,Vehicles,Complex,flux/P0546.jpg
+P0547,flux,4,Juice is garnished with a whole orange slice instead of peel,,not_dictated,rated,a glass of orange juice with an orange peel stuck on the rim,Food & Beverage,Fine-grained Detail,flux/P0547.jpg
+P0548,flux,5,Cats meet around a whiteboard with the requested phrase,,not_dictated,rated,"a group of cats in a meeting. there is a whiteboard with ""stack more layers"" written on it.",Indoor Scenes,Writing & Symbols,flux/P0548.jpg
+P0549,flux,5,"Sloth, outfit, staff, book and cityscape van all visible",,not_dictated,rated,"A DSLR photo of a shiny VW van that has a cityscape painted on it. A smiling sloth stands on grass in front of the van and is wearing a leather jacket, a cowboy hat, a kilt and a bowtie. The sloth is holding a quarterstaff and a big book.",World Knowledge,Complex,flux/P0549.jpg
+P0550,flux,5,Elevated view of the Great Pyramid,,not_dictated,rated,an aerial view of the Great Pyramid,World Knowledge,Perspective,flux/P0550.jpg
+P0551,flux,5,Red 911 approaches a curve in the cloudy mountain scene,,not_dictated,rated,Three-quarters front view of a red 1997 Porsche 911 coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,flux/P0551.jpg
+P0552,flux,4,"Paintings and dog sign match broadly, queen is human",,not_dictated,rated,"A wall in a royal castle. There are two paintings on the wall. The one on the left a detailed oil painting of the royal raccoon king. The one on the right a detailed oil painting of the royal raccoon queen. A cute dog looking at the two paintings, holding a sign saying 'plz conserve'",Indoor Scenes,Complex,flux/P0552.jpg
+P0553,flux,5,Recognizable Alamo facade,,not_dictated,rated,The Alamo,World Knowledge,Basic,flux/P0553.jpg
+P0554,flux,5,White bird in foreground with dinosaur by trees,,not_dictated,rated,a white bird in front of a dinosaur standing by some trees,Outdoor Scenes,Complex,flux/P0554.jpg
+P0555,flux,4,"Yellow Corvette, road and valley match, car faces forward",,not_dictated,rated,Three-quarters front view of a yellow 2017 Corvette coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,flux/P0555.jpg
+P0556,flux,4.5,"Hat and skateboard match, coloring is more graphic than wash",,not_dictated,rated,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. color ink-and-wash drawing,Animals,Writing & Symbols,flux/P0556.jpg
+P0557,flux,5,Frog in studded jacket shouts into microphone on stump,,not_dictated,rated,A punk rock frog in a studded leather jacket shouting into a microphone while standing on a stump,Animals,Fine-grained Detail,flux/P0557.jpg
+P0558,flux,5,Stained glass depicts a still Tyrannosaurus,,not_dictated,rated,a stained glass window depicting a calm tyrannosaurus rex,Illustrations,Style & Format,flux/P0558.jpg
+P0559,flux,5,Pig stands in a forest,,not_dictated,rated,a pig in a forest,Animals,Simple Detail,flux/P0559.jpg
+P0560,flux,5,Koi fish clearly shown,,not_dictated,rated,a koi fish,Animals,Basic,flux/P0560.jpg
+P0561,flux,5,Erupting geyser in impressionistic landscape,,not_dictated,rated,an impressionist painting of the geyser Old Faithful,World Knowledge,Style & Format,flux/P0561.jpg
+P0562,flux,5,Red circle is clearly visible,,not_dictated,rated,a red circle,Illustrations,Basic,flux/P0562.jpg
+P0563,flux,5,Large yellow square on black,,not_dictated,rated,a black background with a large yellow square,Illustrations,Properties & Positioning,flux/P0563.jpg
+P0564,flux,5,Cobra is constructed from salad-like pieces,,not_dictated,rated,A giant cobra snake made from salad,Animals,Imagination,flux/P0564.jpg
+P0565,flux,5,Pig face has an eyepatch,,not_dictated,rated,a pig face with an eye patch,Animals,Imagination,flux/P0565.jpg
+P0566,flux,5,Small house sits on a mountain summit,,not_dictated,rated,a small house on a mountain top,Outdoor Scenes,Simple Detail,flux/P0566.jpg
+P0567,flux,5,Elephant appears in clear silhouette,,not_dictated,rated,the silhouette of an elephant,Animals,Simple Detail,flux/P0567.jpg
+P0568,flux,5,Marine-looking iguana crosses a marked street,,not_dictated,rated,a marine iguana crossing the street,Animals,Simple Detail,flux/P0568.jpg
+P0569,flux,5,Great Wall-like structure borders the ocean,,not_dictated,rated,an ocean at the base of the Great Wall,World Knowledge,Imagination,flux/P0569.jpg
+P0570,flux,4,Red tuxedoed dragon plays chess with conventional pieces,,not_dictated,rated,A red dragon dressed in a tuxedo and playing chess. The chess pieces are fashioned after robots.,Animals,Imagination,flux/P0570.jpg
+P0571,flux,5,Close-up of ostrich face,,not_dictated,rated,a close-up of an ostrich's face,Animals,Perspective,flux/P0571.jpg
+P0572,flux,5,One beer left and two beer containers right of pineapple,,not_dictated,rated,a pineapple with one beer to its left and two beers on its right,Food & Beverage,Complex,flux/P0572.jpg
+P0573,flux,5,White bench in front of grand piano,,not_dictated,rated,a grand piano with a white bench,Indoor Scenes,Simple Detail,flux/P0573.jpg
+P0574,flux,4,"Blue hat, red gloves and green top match, yellow pants absent",,not_dictated,rated,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants",Illustrations,Style & Format,flux/P0574.jpg
+P0575,flux,5,Exactly three green peppers,,not_dictated,rated,three green peppers,Food & Beverage,Quantity,flux/P0575.jpg
+P0576,flux,3,More than ten apples appear,,not_dictated,rated,ten red apples,Produce & Plants,Quantity,flux/P0576.jpg
+P0577,flux,5,Tree is reflected in blue car glass,,not_dictated,rated,a tree reflected in the sunroof of a blue car,Produce & Plants,Complex,flux/P0577.jpg
+P0578,flux,4.5,"Yellow shuttle and South America visible, specific shuttle identity unclear",,not_dictated,rated,A photo of the Space Shuttle Endeavor painted yellow and flying over the Earth. The continent of South America is visible.,World Knowledge,Complex,flux/P0578.jpg
+P0579,flux,4,"Mountain and sea visible, poster format unclear",,not_dictated,rated,A movie poster of mountain and sea,Artifacts,Simple Detail,flux/P0579.jpg
+P0580,flux,5,Coffee mug displays an ankh,,not_dictated,rated,a coffee mug with an ankh symbol on it,Artifacts,Writing & Symbols,flux/P0580.jpg
+P0581,flux,5,Horse appears to read a newspaper,,not_dictated,rated,a horse reading a newspaper,Animals,Simple Detail,flux/P0581.jpg
+P0582,flux,3,Horse statue is present on pedestal,,not_dictated,rated,a large stone pedestal without a statue of a horse on it,Artifacts,Linguistic Structures,flux/P0582.jpg
+P0583,flux,3.5,Red block overlaps the front of blue pyramid,,not_dictated,rated,a red block to the left of a blue pyramid,Illustrations,Properties & Positioning,flux/P0583.jpg
+P0584,flux,3,Street contains visible cars,,not_dictated,rated,a street without vehicles,Outdoor Scenes,Linguistic Structures,flux/P0584.jpg
+P0585,flux,5,Cat tail emerges from under couch,,not_dictated,rated,a cat's tail showing under a couch,Animals,Fine-grained Detail,flux/P0585.jpg
+P0586,flux,5,Wombat raises both arms with red backpack and Mount Rushmore behind,,not_dictated,rated,A close-up photo of a wombat wearing a red backpack and raising both arms in the air. Mount Rushmore is in the background.,World Knowledge,Complex,flux/P0586.jpg
+P0587,flux,4,"Woman and phone match, painting style appears mostly modern",,not_dictated,rated,"close-up portrait of a smiling businesswoman holding a cell phone, oil painting in the style of Rembrandt",People,Style & Format,flux/P0587.jpg
+P0588,flux,4,"Raccoon and accessories match, Chinese painting cues are limited",,not_dictated,rated,"A raccoon wearing formal clothes, wearing a tophat and holding a cane. The raccoon is holding a garbage bag. Oil painting in the style of traditional Chinese painting.",Arts,Complex,flux/P0588.jpg
+P0589,flux,5,Laptop screen shows a document editor,,not_dictated,rated,a laptop screen showing a document being edited,Artifacts,Writing & Symbols,flux/P0589.jpg
+P0590,flux,5,Helicopter flies over recognizable Yosemite cliffs,,not_dictated,rated,A helicopter flies over Yosemite.,World Knowledge,Fine-grained Detail,flux/P0590.jpg
+P0591,flux,3,"London Eye matches, dinosaur has a short neck and large head",,not_dictated,rated,a diplodocus standing in front of the Millennium Wheel,World Knowledge,Imagination,flux/P0591.jpg
+P0592,flux,3,"Red bicycle spokes are visible, but wheel appears metal",,not_dictated,rated,a bicycle wheel that is made of red yarn,Vehicles,Imagination,flux/P0592.jpg
+P0593,flux,4.5,"Macro coral shows ridges, though pattern is somewhat cauliflower-like",,not_dictated,rated,a macro photograph of brain coral,Animals,Perspective,flux/P0593.jpg
+P0594,flux,5,Costumed donkey lectures before equations and students,,not_dictated,rated,A high resolution photo of a donkey in a clown costume giving a lecture at the front of a lecture hall. The blackboard has mathematical equations on it. There are many students in the lecture hall.,Indoor Scenes,Complex,flux/P0594.jpg
+P0595,flux,5,Blue 5 is near top of post by sidewalk,,not_dictated,rated,a sidewalk next to a wooden post with a blue '5' painted on top,Outdoor Scenes,Fine-grained Detail,flux/P0595.jpg
+P0596,flux,4,"Penguins in snow, strong snowfall is not obvious",,not_dictated,rated,a group of penguins in a snowstorm,Animals,Fine-grained Detail,flux/P0596.jpg
+P0597,flux,3,Sound holes indicate violin front rather than back,,not_dictated,rated,the back of a violin,Artifacts,Perspective,flux/P0597.jpg
+P0598,flux,5,Parthenon-like colonnade appears before pyramid,,not_dictated,rated,the Parthenon in front of the Great Pyramid,World Knowledge,Imagination,flux/P0598.jpg
+P0599,flux,4,"Blue vintage 911 and setting match, viewpoint is straight-on",,not_dictated,rated,Three-quarters front view of a blue 1977 Porsche 911 coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,flux/P0599.jpg
+P0600,flux,3.5,"Gecko-like figure has hat and flag, but looks painted rather than marble",,not_dictated,rated,Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Marble statue.,Animals,Style & Format,flux/P0600.jpg
+P0601,flux,3,"Faces and cowboy hats shown, but five icons replace 2x2 grid",,not_dictated,rated,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like macaroons. All of the macaroons are wearing cowboy hats.",Illustrations,Complex,flux/P0601.jpg
+P0602,flux,3.5,"Red rusty truck matches, doors and windshield don't",,not_dictated,rated,three quarters view of a rusty old red pickup truck with white doors and a smashed windshield,Vehicles,Perspective,flux/P0602.jpg
+P0603,flux,4,"Lavender backpack has plush dinosaur, frill resembles Stegosaurus",,not_dictated,rated,a lavender backpack with a triceratops stuffed animal head on top,Artifacts,Simple Detail,flux/P0603.jpg
+P0604,flux,4,"Car is in city with whimsical styling, friendly expression unclear",,not_dictated,rated,a friendly car in the city,Vehicles,Simple Detail,flux/P0604.jpg
+P0605,flux,3,Hull lettering is misspelled,,not_dictated,rated,a boat with 'BLUE GROOVE' written on its hull,Vehicles,Writing & Symbols,flux/P0605.jpg
+P0606,flux,5,Testarossa-like car in front of Kremlin,,not_dictated,rated,a Ferrari Testarossa in front of the Kremlin,World Knowledge,Fine-grained Detail,flux/P0606.jpg
+P0607,flux,5,Tiger with hat and yin-yang board in woodcut-like linework,,not_dictated,rated,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. woodcut,Animals,Writing & Symbols,flux/P0607.jpg
+P0608,flux,5,Crown has prominent central ruby,,not_dictated,rated,a crown with a ruby in its center,Artifacts,Simple Detail,flux/P0608.jpg
+P0609,flux,5,Robot holds a legible Let's PAINT sign,,not_dictated,rated,"a robot holding a sign with ""Let's PAINT!"" written on it",Artifacts,Writing & Symbols,flux/P0609.jpg
+P0610,flux,5,Sword is shown with a stone,,not_dictated,rated,a sword in a stone,Artifacts,Simple Detail,flux/P0610.jpg
+P0611,flux,5,Overhead view of Ha Long Bay-like karst islands,,not_dictated,rated,An aerial view of Ha Long Bay,World Knowledge,Perspective,flux/P0611.jpg
+P0612,flux,3,"Dog and chalkboard appear, cap is forward and writing action absent",,not_dictated,rated,a dog wearing a baseball cap backwards and writing BONEZ on a chalkboard,Animals,Writing & Symbols,flux/P0612.jpg
+P0613,flux,5,Seven dogs gather around poker table,,not_dictated,rated,7 dogs sitting around a poker table,Animals,Quantity,flux/P0613.jpg
+P0614,flux,5,Painted two-story house launches like a rocket,,not_dictated,rated,An oil painting of a two-story house lifting off the ground like a rocket.,Arts,Imagination,flux/P0614.jpg
+P0615,flux,5,White towel displays cartoon cat,,not_dictated,rated,a white towel with a cartoon of a cat on it,Artifacts,Writing & Symbols,flux/P0615.jpg
+P0616,flux,5,Close-up clearly shows owl eyes,,not_dictated,rated,a close-up of the eyes of an owl,Animals,Perspective,flux/P0616.jpg
+P0617,flux,4,"Stack of books on shelf, exact count is uncertain",,not_dictated,rated,a bookshelf with ten books stacked vertically,Artifacts,Quantity,flux/P0617.jpg
+P0618,flux,5,"Sloth outfit, book, staff and decorated van match",,not_dictated,rated,"A smiling sloth wearing a leather jacket, a cowboy hat, a kilt and a bowtie. The sloth is holding a quarterstaff and a big book. The sloth stands a few feet in front of a shiny VW van. The van has a cityscape painted on it and parked on grass.",World Knowledge,Complex,flux/P0618.jpg
+P0619,flux,5,Crescent moon framed by dark branches,,not_dictated,rated,a crescent moon viewed between tree branches at night,Outdoor Scenes,Fine-grained Detail,flux/P0619.jpg
+P0620,flux,5,Cloud forms a teacup with a handle,,not_dictated,rated,a cloud in the shape of a teacup,Outdoor Scenes,Style & Format,flux/P0620.jpg
+P0621,flux,4,Violin is beside two apples,,not_dictated,rated,a violin next to an apple,Artifacts,Simple Detail,flux/P0621.jpg
+P0622,flux,3.5,"Bird and squirrel shown, squirrel already holds apple and extra squirrel appears",,not_dictated,rated,A bird gives an apple to a squirrel,Animals,Linguistic Structures,flux/P0622.jpg
+P0623,flux,5,Ming-style porcelain vase on tufted leather surface,,not_dictated,rated,A photo of a Ming Dynasty vase on a leather topped table.,World Knowledge,Fine-grained Detail,flux/P0623.jpg
+P0624,flux,5,Subway train clearly shown,,not_dictated,rated,a subway train,Vehicles,Simple Detail,flux/P0624.jpg
+P0625,flux,4,"Tigers spiral around and damage tower, watercolor quality is approximate",,not_dictated,rated,A tornado made of tigers crashing into a skyscraper. painting in the style of watercolor.,Arts,Imagination,flux/P0625.jpg
+P0626,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a close-up of a bloody mary cocktail,Food & Beverage,Perspective,
+P0627,flux,5,Ice cream cone is clear in thumbnail composition,,not_dictated,rated,a thumbnail image of an ice cream cone,Illustrations,Style & Format,flux/P0627.jpg
+P0628,flux,4,"Lung imagery reflects the disease concept, specific cause is unclear",,not_dictated,rated,Pneumonoultramicroscopicsilicovolcanoconiosis,Abstract,Linguistic Structures,flux/P0628.jpg
+P0629,flux,4,"Red flower grows on rocky ground, moonlike body also appears in sky",,not_dictated,rated,a flower with large red petals growing on the moon's surface,Produce & Plants,Imagination,flux/P0629.jpg
+P0630,flux,5,Bottle of red wine clearly shown,,not_dictated,rated,a bottle of red wine,Food & Beverage,Simple Detail,flux/P0630.jpg
+P0631,flux,5,Giant cobra has visible corn-kernel texture,,not_dictated,rated,A giant cobra snake made from corn,Animals,Imagination,flux/P0631.jpg
+P0632,flux,2.5,Unsettling illustration and approximate spelling suggest the concept only loosely,,not_dictated,rated,Incomprehensibilities,Abstract,Linguistic Structures,flux/P0632.jpg
+P0633,flux,5,"Sloth, requested costume and props appear before old floral van",,not_dictated,rated,"A smiling sloth wearing a leather jacket, bowtie, kilt and cowboy hat. The sloth is holding a quarterstaff and a big book. The sloth is standing on grass a few feet in front of a rusty old VW van with flowers painted on it. wide-angle lens from below.",World Knowledge,Perspective,flux/P0633.jpg
+P0634,flux,5,Kremlin-like landmark under sunny blue sky,,not_dictated,rated,a view of the Kremlin on a sunny day,World Knowledge,Fine-grained Detail,flux/P0634.jpg
+P0635,flux,3.5,"Tiger has hat and skateboard, marble look and symbol are unclear",,not_dictated,rated,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. marble statue,Animals,Writing & Symbols,flux/P0635.jpg
+P0636,flux,5,Colorful painted hamster-dragon hybrid in psychedelic setting,,not_dictated,rated,a high-quality oil painting of a psychedelic hamster dragon,Arts,Style & Format,flux/P0636.jpg
+P0637,flux,3,"Small red square on black, yellow circle absent",,not_dictated,rated,a black background with a large yellow circle and a small red square,Illustrations,Properties & Positioning,flux/P0637.jpg
+P0638,flux,5,Dog and squirrel share apple in an apparent handover,,not_dictated,rated,A dog gives an apple to a squirrel,Animals,Linguistic Structures,flux/P0638.jpg
+P0639,flux,5,Ceiling fan has five brown blades,,not_dictated,rated,a ceiling fan with five brown blades,Indoor Scenes,Quantity,flux/P0639.jpg
+P0640,flux,5,Open sheet music sits above piano keys,,not_dictated,rated,a piano with an open song book above the keys,Indoor Scenes,Simple Detail,flux/P0640.jpg
+P0641,flux,2.5,"Book cover shown, title misspelled and author absent",,not_dictated,rated,the cover of a book called 'Backpropaganda' by I.C. Gradients,Illustrations,Writing & Symbols,flux/P0641.jpg
+P0642,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,"a yellow wall with 'Hello, world.' written on it",Indoor Scenes,Writing & Symbols,
+P0643,flux,2,"Orange A and faint elephant cues, P and X missing",,not_dictated,rated,"the letters P A X forming a very simple outline of an elephant's shape.  the elephant is facing left. vector art, orange logo.",Illustrations,Writing & Symbols,flux/P0643.jpg
+P0644,flux,3,Player appears to kick rather than head the ball,,not_dictated,rated,a man heading a soccer ball,People,Simple Detail,flux/P0644.jpg
+P0645,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,A cartoon tiger face,Animals,Style & Format,
+P0646,flux,5,"Red heart is prominent, with decorative framing",,not_dictated,rated,Icon of a red heart,Illustrations,Style & Format,flux/P0646.jpg
+P0647,flux,5,Painting of a recognizable Venice canal,,not_dictated,rated,a painting of a canal in Venice,World Knowledge,Style & Format,flux/P0647.jpg
+P0648,flux,2.5,Both ingredients appear but counts and placement differ,,not_dictated,rated,five green peppers to the right of two red onions,Food & Beverage,Quantity,flux/P0648.jpg
+P0649,flux,5,Green pepper cut into many rings,,not_dictated,rated,a green pepper sliced into many pieces,Food & Beverage,Simple Detail,flux/P0649.jpg
+P0650,flux,4.5,"Koala, hat, train and palms match, rain is faint",,not_dictated,rated,A train ride in the monsoon rain in Kerala. With a Koala bear wearing a hat looking out of the window. There is a lot of coconut trees out of the window.,World Knowledge,Complex,flux/P0650.jpg
+P0651,flux,4,Cow jumps with moon above rather than beneath it,,not_dictated,rated,a cow jumping over the moon,Animals,Imagination,flux/P0651.jpg
+P0652,flux,5,Napoleon-like costumed cat holds cheese in poster layout,,not_dictated,rated,a propaganda poster depicting a cat dressed as french emperor napoleon holding a piece of cheese,Artifacts,Complex,flux/P0652.jpg
+P0653,flux,5,Two red boxes are visible,,not_dictated,rated,two red boxes,Illustrations,Quantity,flux/P0653.jpg
+P0654,flux,5,Wooden logs clearly depict wood,,not_dictated,rated,wood,Abstract,Basic,flux/P0654.jpg
+P0655,flux,3,Only one apparent pair of twins,,not_dictated,rated,two sets of identical twins,People,Quantity,flux/P0655.jpg
+P0656,flux,5,Large white yacht in calm sunny bay,,not_dictated,rated,a large white yacht in a calm bay on a sunny day,Vehicles,Fine-grained Detail,flux/P0656.jpg
+P0657,flux,5,"Well-dressed raccoon with dark, portrait-style lighting",,not_dictated,rated,"portrait of a well-dressed raccoon, oil painting in the style of Rembrandt",Arts,Style & Format,flux/P0657.jpg
+P0658,flux,4.5,"Charcoal-like gecko drawing, flag and hat look atypical",,not_dictated,rated,Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Charcoal.,Animals,Style & Format,flux/P0658.jpg
+P0659,flux,4,"Vase with toucans and soccer ball, hieroglyphic style weak",,not_dictated,rated,A photo of an Athenian vase with a painting of toucans playing soccer in the style of Egyptian hieroglyphics,World Knowledge,Style & Format,flux/P0659.jpg
+P0660,flux,4,Shirt reads a close spelling of requested phrase,,not_dictated,rated,a t-shirt with 'Archaelogy Rocks!' written on it,Artifacts,Writing & Symbols,flux/P0660.jpg
+P0661,flux,5,"Beaver, glasses, vest, tie, library and books are visible",,not_dictated,rated,"A dignified beaver wearing glasses, a vest, and colorful neck tie. He stands next to a tall stack of books in a library.",Animals,Complex,flux/P0661.jpg
+P0662,flux,5,Woman appears to look toward house,,not_dictated,rated,a woman looking at a house,People,Simple Detail,flux/P0662.jpg
+P0663,flux,4,"Cobra looks pancake-like, but individual pancakes are indistinct",,not_dictated,rated,A giant cobra snake made from pancakes,Animals,Imagination,flux/P0663.jpg
+P0664,flux,5,Giraffe walks across green grassy field,,not_dictated,rated,A giraffe walking through a green grass covered field,Animals,Simple Detail,flux/P0664.jpg
+P0665,flux,5,Brown trash bin is left of blue recycling bin,,not_dictated,rated,a brown trash bin to the left of a blue recycling bin,Artifacts,Properties & Positioning,flux/P0665.jpg
+P0666,flux,3,"Airport scene shows planes, but three lined up is unclear",,not_dictated,rated,three airplanes parked in a row at a terminal,Vehicles,Quantity,flux/P0666.jpg
+P0667,flux,5,Stylized painted Times Square lights,,not_dictated,rated,an abstract painting of the lights at Times Square,World Knowledge,Style & Format,flux/P0667.jpg
+P0668,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a Harley-Davidson motorcycle with a flame decal,Vehicles,Fine-grained Detail,
+P0669,flux,3.5,"Red pickup and setting match, but viewed from rear",,not_dictated,rated,Three-quarters front view of a red 1997 Ford F-150 coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,flux/P0669.jpg
+P0670,flux,2,Jupiter appears alone without visible moons,,not_dictated,rated,an image of the moons of the planet Jupiter,Outdoor Scenes,Perspective,flux/P0670.jpg
+P0671,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Watercolor.,Animals,Style & Format,
+P0672,flux,5,Rhinoceros is in blue pickup flatbed,,not_dictated,rated,a blue pickup truck with a rhinoceros in its flatbed,Vehicles,Fine-grained Detail,flux/P0672.jpg
+P0673,flux,5,Road clearly depicted,,not_dictated,rated,a road,Outdoor Scenes,Basic,flux/P0673.jpg
+P0674,flux,5,Taj Mahal and reflection in charcoal-like sketch,,not_dictated,rated,Taj Mahal with its reflection. detailed charcoal sketch.,World Knowledge,Style & Format,flux/P0674.jpg
+P0675,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,an abstract painting of a spaceship,Arts,Style & Format,
+P0676,flux,5,Kangaroo hops in grassy park,,not_dictated,rated,a kangaroo jumping through the park,Animals,Simple Detail,flux/P0676.jpg
+P0677,flux,3.5,Three musicians visible on stage before crowd,,not_dictated,rated,a four-piece band on a stage in front of a small crowd,People,Quantity,flux/P0677.jpg
+P0678,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a paranoid android freaking out and jumping into the air because it is surrounded by colorful Easter eggs,Artifacts,Complex,
+P0679,flux,5,Sad facial expression and green hair clear,,not_dictated,rated,a sad man with green hair,People,Simple Detail,flux/P0679.jpg
+P0680,flux,4,Clock tower seen from elevated but near-level viewpoint,,not_dictated,rated,view of a clock tower from above,Artifacts,Perspective,flux/P0680.jpg
+P0681,flux,3,Six red balls instead of five,,not_dictated,rated,five red balls,Artifacts,Quantity,flux/P0681.jpg
+P0682,flux,5,Wooden storage chest clearly shown,,not_dictated,rated,a chest,Artifacts,Basic,flux/P0682.jpg
+P0683,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a kitchen,Indoor Scenes,Basic,
+P0684,flux,5,Two differently marked guinea pigs take parsley from a hand,,not_dictated,rated,brown white and black white guinea pigs eating parsley handed to them,Animals,Fine-grained Detail,flux/P0684.jpg
+P0685,flux,4.5,"Outfit, cane and bag match, Hokusai influence approximate",,not_dictated,rated,"A raccoon wearing formal clothes, wearing a tophat and holding a cane. The raccoon is holding a garbage bag. Oil painting in the style of Hokusai.",Arts,Complex,flux/P0685.jpg
+P0686,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a living room,Indoor Scenes,Basic,
+P0687,flux,5,Union Jack visible on rusty corrugated metal,,not_dictated,rated,the flag of the United Kingdom painted in rusty corrugated iron,World Knowledge,Style & Format,flux/P0687.jpg
+P0688,flux,5,Traditional windmill surrounded by flowers,,not_dictated,rated,an old-fashioned windmill surrounded by flowers,Outdoor Scenes,Fine-grained Detail,flux/P0688.jpg
+P0689,flux,3,"One elephant stands on another, without a three-high stack",,not_dictated,rated,three elephants standing on top of each other,Animals,Quantity,flux/P0689.jpg
+P0690,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,The man who whistles tunes pianos.,People,Linguistic Structures,
+P0691,flux,4,"Red apples are somewhat square, leaves are rounded",,not_dictated,rated,square red apples on a tree with circular green leaves,Produce & Plants,Imagination,flux/P0691.jpg
+P0692,flux,5,Trees viewed through car window in rain,,not_dictated,rated,trees seen through a car window on a rainy day,Outdoor Scenes,Perspective,flux/P0692.jpg
+P0693,flux,5,Horse and cart clearly identifiable,,not_dictated,rated,a thumbnail image of a horse and cart,Illustrations,Style & Format,flux/P0693.jpg
+P0694,flux,5,Two people face each other,,not_dictated,rated,two people facing each other,People,Perspective,flux/P0694.jpg
+P0695,flux,5,Cat appears mid-jump down from wall,,not_dictated,rated,a cat jumping down from a wall,Animals,Simple Detail,flux/P0695.jpg
+P0696,flux,4,"Poker table and two turned backs visible, seven dogs unclear",,not_dictated,rated,"7 dogs sitting around a poker table, two of which are turning away.",Animals,Quantity,flux/P0696.jpg
+P0697,flux,2.5,"Macaron faces shown, grid and cowboy hats incomplete",,not_dictated,rated,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats.",Illustrations,Complex,flux/P0697.jpg
+P0698,flux,5,Violin clearly depicted,,not_dictated,rated,a violin,Artifacts,Basic,flux/P0698.jpg
+P0699,flux,2.5,Yellow rings and solid blue strokes replace swirl and dashes,,not_dictated,rated,a yellow swirl next to a blue dashed line.,Illustrations,Properties & Positioning,flux/P0699.jpg
+P0700,flux,5,Neon futuristic city strongly matches synthwave,,not_dictated,rated,a futuristic city in synthwave style,Outdoor Scenes,Style & Format,flux/P0700.jpg
+P0701,flux,5,Stern Greek-style statue cradles large-headed cat,,not_dictated,rated,Greek statue of a man comforting a cat. The cat has a big head. The man looks angry.,People,Complex,flux/P0701.jpg
+P0702,flux,5,Musical notes are displayed on computer screen,,not_dictated,rated,a series of musical notes on a computer screen,Artifacts,Writing & Symbols,flux/P0702.jpg
+P0703,flux,5,Cash is piled on a wooden table,,not_dictated,rated,a pile of cash on a wooden table,Artifacts,Quantity,flux/P0703.jpg
+P0704,flux,5,Recognizable Great Wall scene,,not_dictated,rated,the Great Wall,World Knowledge,Basic,flux/P0704.jpg
+P0705,flux,5,Waterfall clearly visible,,not_dictated,rated,waterfall,Outdoor Scenes,Basic,flux/P0705.jpg
+P0706,flux,5,Basketball is left of two soccer balls on gravel,,not_dictated,rated,a basketball to the left of two soccer balls on a gravel driveway,Artifacts,Complex,flux/P0706.jpg
+P0707,flux,5,Expression strongly conveys anger,,not_dictated,rated,anger,Abstract,Basic,flux/P0707.jpg
+P0708,flux,3,"Baseballs and tennis balls appear, but counts and types mix",,not_dictated,rated,two baseballs next to three tennis balls,Artifacts,Quantity,flux/P0708.jpg
+P0709,flux,2.5,"Horizon visible, Saturn is barely identifiable",,not_dictated,rated,Saturn rises on the horizon.,Outdoor Scenes,Perspective,flux/P0709.jpg
+P0710,flux,5,Sushi forms a recognizable United States map,,not_dictated,rated,A map of the United States made out of sushi on the table.,World Knowledge,Fine-grained Detail,flux/P0710.jpg
+P0711,flux,5,Full moon peeks between dark clouds at night,,not_dictated,rated,a full moon peeking through clouds at night,Outdoor Scenes,Fine-grained Detail,flux/P0711.jpg
+P0712,flux,5,Recognizable Times Square scene,,not_dictated,rated,Times Square,World Knowledge,Basic,flux/P0712.jpg
+P0713,flux,3,Shoe rack visibly contains many pairs,,not_dictated,rated,a shoe rack without any pairs of shoes on it,Artifacts,Linguistic Structures,flux/P0713.jpg
+P0714,flux,3.5,"Vintage football badge shown, requested club name is misspelled",,not_dictated,rated,"The 1970s logo for a london-area football club called ""The Rumbury Wanderers""",World Knowledge,Imagination,flux/P0714.jpg
+P0715,flux,5,Tree is rendered as a stylized vector-like illustration,,not_dictated,rated,A vector illustration of a tree,Illustrations,Style & Format,flux/P0715.jpg
+P0716,flux,5,Sunglass-wearing llama stands on spacecraft with Earth behind,,not_dictated,rated,A photo of llama wearing sunglasses standing on the deck of a spaceship with the Earth in the background.,Animals,Imagination,flux/P0716.jpg
+P0717,flux,3.5,"Red stack and blue sphere match, cone count and positions differ",,not_dictated,rated,a stack of three red cubes with a blue sphere on the right and two green cones on the left,Illustrations,Properties & Positioning,flux/P0717.jpg
+P0718,flux,5,Large yellow circular outline on black,,not_dictated,rated,a black background with a large yellow circle,Illustrations,Properties & Positioning,flux/P0718.jpg
+P0719,flux,5,BE KIND appears on white tile,,not_dictated,rated,graffiti spelling BE KIND on white subway tile,Illustrations,Writing & Symbols,flux/P0719.jpg
+P0720,flux,4,"Massive robot and cup head appear, car-crushing contact is unclear",,not_dictated,rated,a massive robot with a coffee cup head. it is standing in the street with one foot smashing a car.,Artifacts,Imagination,flux/P0720.jpg
+P0721,flux,5,Smiling sloth shown with all listed gear,,not_dictated,rated,"A smiling sloth wearing a leather jacket, a cowboy hat, a kilt and a bowtie. The sloth is holding a quarterstaff and a big book.",Animals,Fine-grained Detail,flux/P0721.jpg
+P0722,flux,5,Studded jacket frog performs on boulder,,not_dictated,rated,A punk rock frog in a studded leather jacket shouting into a microphone while standing on a boulder,Animals,Fine-grained Detail,flux/P0722.jpg
+P0723,flux,5,Three children sit on jungle gym,,not_dictated,rated,a jungle gym with three kids on it,People,Quantity,flux/P0723.jpg
+P0724,flux,5,Close-up of a margarita,,not_dictated,rated,a close-up of a margarita,Food & Beverage,Perspective,flux/P0724.jpg
+P0725,flux,5,Recognizable line drawing of a power drill,,not_dictated,rated,a drawing of a power drill,Illustrations,Style & Format,flux/P0725.jpg
+P0726,flux,5,Three small yellow boxes on large blue box,,not_dictated,rated,three small yellow boxes on a large blue box,Illustrations,Properties & Positioning,flux/P0726.jpg
+P0727,flux,5,Woman swings hammer at ice goose,,not_dictated,rated,a woman using a sledgehammer to smash an ice sculpture of a goose,People,Complex,flux/P0727.jpg
+P0728,flux,3.5,"Regional map appears, but Google styling and clear highlight are missing",,not_dictated,rated,A Google map highlighting Vietnam,World Knowledge,Simple Detail,flux/P0728.jpg
+P0729,flux,5,Close-up of palm with a sprouting plant,,not_dictated,rated,a close up of a handpalm with leaves growing from it,People,Perspective,flux/P0729.jpg
+P0730,flux,5,House clearly depicted,,not_dictated,rated,a house,Outdoor Scenes,Basic,flux/P0730.jpg
+P0731,flux,5,Coffee cups visibly read LOVE and PEACE,,not_dictated,rated,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other.",Artifacts,Writing & Symbols,flux/P0731.jpg
+P0732,flux,3,"Dragons shown, count and separate dinosaur are unclear",,not_dictated,rated,Four dragons surrounding a dinosaur,Animals,Quantity,flux/P0732.jpg
+P0733,flux,5,Giraffe in white swimwear poised on diving board,,not_dictated,rated,a giraffe wearing a white bathing suit and carefully stepping to the edge of a diving board and preparing to dive,Animals,Complex,flux/P0733.jpg
+P0734,flux,5,Fireworks burst above Parthenon-like temple,,not_dictated,rated,fireworks above the Parthenon,World Knowledge,Fine-grained Detail,flux/P0734.jpg
+P0735,flux,5,Old Faithful-like geyser erupts in Yellowstone-like setting,,not_dictated,rated,the geyser Old Faithful,World Knowledge,Basic,flux/P0735.jpg
+P0736,flux,3,More than three yellow boxes visible,,not_dictated,rated,three small yellow boxes,Illustrations,Quantity,flux/P0736.jpg
+P0737,flux,5,Mirror shards reflect horned owl eyes,,not_dictated,rated,long shards of a broken mirror reflecting the eyes of a great horned owl,Artifacts,Perspective,flux/P0737.jpg
+P0738,flux,5,Metallic blue sphere sits left of cardboard box,,not_dictated,rated,a metallic blue sphere to the left of a brown cardboard box,Illustrations,Properties & Positioning,flux/P0738.jpg
+P0739,flux,4.5,Boy holds board as girl prepares brush beside painted mark,,not_dictated,rated,A boy holds and a girl paints a piece of wood.,People,Linguistic Structures,flux/P0739.jpg
+P0740,flux,4.5,"Anubis attire matches, exact Los Angeles skyline is unclear",,not_dictated,rated,"a portrait of a statue of the Egyptian god Anubis wearing aviator goggles, white t-shirt and leather jacket. the skyline of Los Angeles at night can be seen in the background.",World Knowledge,Complex,flux/P0740.jpg
+P0741,flux,4.5,"Man offers laptop to woman, boy already holds book",,not_dictated,rated,A man gives a woman a laptop and a boy a book.,People,Linguistic Structures,flux/P0741.jpg
+P0742,flux,5,Yellow wall is clearly depicted,,not_dictated,rated,a yellow wall,Artifacts,Simple Detail,flux/P0742.jpg
+P0743,flux,3,An oar is visibly laid across rowboat,,not_dictated,rated,a rowboat without paddles,Vehicles,Linguistic Structures,flux/P0743.jpg
+P0744,flux,4,"Daytime moon visible, lit portion is greater than half",,not_dictated,rated,a half moon in the day sky,Outdoor Scenes,Imagination,flux/P0744.jpg
+P0745,flux,5,Panda clearly depicted,,not_dictated,rated,a panda,Animals,Basic,flux/P0745.jpg
+P0746,flux,5,Triangle contains a smiling face,,not_dictated,rated,a triangle with a smiling face,Illustrations,Imagination,flux/P0746.jpg
+P0747,flux,5,Cloud hangs over mountain summit,,not_dictated,rated,a mountain with a cloud hanging over it,Outdoor Scenes,Simple Detail,flux/P0747.jpg
+P0748,flux,5,Clock tower is viewed from below,,not_dictated,rated,view of a clock tower from below,Artifacts,Perspective,flux/P0748.jpg
+P0749,flux,4,"Tigers are inside stable, but mostly stand in aisle",,not_dictated,rated,a horse corral with tigers standing in each stall,Animals,Imagination,flux/P0749.jpg
+P0750,flux,5,Eagle swoops with a small rodent in its talons,,not_dictated,rated,an eagle swooping down to catch a mouse,Animals,Fine-grained Detail,flux/P0750.jpg
+P0751,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a wooden post with a yellow '3' painted on top,Outdoor Scenes,Writing & Symbols,
+P0752,flux,4.5,"Surreal sports car merges with clock, melting is subtle",,not_dictated,rated,"a sport car melting into a clock, surrealist painting in the style of Salvador Dali",Arts,Style & Format,flux/P0752.jpg
+P0753,flux,5,Exactly three wine bottles,,not_dictated,rated,three wine bottles,Artifacts,Quantity,flux/P0753.jpg
+P0754,flux,5,Flag prominently shows dinosaur,,not_dictated,rated,a flag with a dinosaur on it,Illustrations,Writing & Symbols,flux/P0754.jpg
+P0755,flux,5,Two motorcycles angle toward each other,,not_dictated,rated,two motorcycles facing each other,Vehicles,Quantity,flux/P0755.jpg
+P0756,flux,4,"Train heads toward large moon, still on terrestrial tracks",,not_dictated,rated,a train going to the moon,Vehicles,Imagination,flux/P0756.jpg
+P0757,flux,3,Lizard still has a visible long tail,,not_dictated,rated,a lizard that just lost its tail,Animals,Simple Detail,flux/P0757.jpg
+P0758,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,an antique chest with three drawers,Artifacts,Quantity,
+P0759,flux,3,"Pixel-art corgi is visible, pizza is absent",,not_dictated,rated,a pixel art corgi pizza,Illustrations,Style & Format,flux/P0759.jpg
+P0760,flux,5,Girl reaches for kite near tree branches,,not_dictated,rated,a girl getting a kite out of a tree,People,Fine-grained Detail,flux/P0760.jpg
+P0761,flux,3.5,"Vase and toucans match, tennis equipment and hieroglyphic style unclear",,not_dictated,rated,A photo of an Athenian vase with a painting of toucans playing tennis in the style of Egyptian hieroglyphics,World Knowledge,Style & Format,flux/P0761.jpg
+P0762,flux,4,Square on white is partly blue and partly orange,,not_dictated,rated,a white background with a large blue square,Illustrations,Properties & Positioning,flux/P0762.jpg
+P0763,flux,5,Abstract geometric painting of Statue of Liberty,,not_dictated,rated,An abstract painting of the Statue of Liberty,World Knowledge,Style & Format,flux/P0763.jpg
+P0764,flux,3,Only two yellow cones are visible on tennis court,,not_dictated,rated,a tennis court with three yellow cones on it,Outdoor Scenes,Quantity,flux/P0764.jpg
+P0765,flux,5,Erupting volcano clearly depicted,,not_dictated,rated,a volcano,Outdoor Scenes,Basic,flux/P0765.jpg
+P0766,flux,5,Red circle visibly overlays blue square,,not_dictated,rated,a red circle on top of a blue square,Illustrations,Properties & Positioning,flux/P0766.jpg
+P0767,flux,4,"Two standing violins shown, extra upright bows appear",,not_dictated,rated,two violins standing up with their bows on the ground in front of them,Artifacts,Quantity,flux/P0767.jpg
+P0768,flux,5,Motorcycle in ornate lobby clearly reads BUZZ,,not_dictated,rated,"a motorcycle parked in an ornate bank lobby with ""BUZZ"" written on its body",Vehicles,Writing & Symbols,flux/P0768.jpg
+P0769,flux,3,Television displays a twilight city but looks like a solid screen,,not_dictated,rated,A television made of water that displays an image of a cityscape at night.,Artifacts,Imagination,flux/P0769.jpg
+P0770,flux,5,Family group clearly depicted,,not_dictated,rated,a family,People,Basic,flux/P0770.jpg
+P0771,flux,5,Chair resembles a watermelon,,not_dictated,rated,a watermelon chair,Artifacts,Imagination,flux/P0771.jpg
+P0772,flux,3,"White flag with red circle shown, separate blue flag absent",,not_dictated,rated,a white flag with a red circle next to a solid blue flag,Artifacts,Properties & Positioning,flux/P0772.jpg
+P0773,flux,,Image absent from supplied FLUX ZIP,,missing_image,missing_image,a yellow diamond-shaped sign with a puma silhouette,Artifacts,Fine-grained Detail,
+P0774,flux,3,"Monster soup visible, requested wording is absent",,not_dictated,rated,A bowl of soup that looks like a monster with tofu says deep learning,Food & Beverage,Imagination,flux/P0774.jpg
+P0775,flux,5,"Helmeted, caped teddy rides motorcycle with Rio-like peaks behind",,not_dictated,rated,A teddy bear wearing a motorcycle helmet and cape is riding a motorcycle in Rio de Janeiro with Dois Irmãos in the background,World Knowledge,Fine-grained Detail,flux/P0775.jpg
+P0776,flux,4,"Frog and printed frog match, title has an extra o",,not_dictated,rated,"A photo of a frog reading the newspaper named ""Toaday"" written on it. There is a frog printed on the newspaper too.",Animals,Perspective,flux/P0776.jpg
+P0777,flux,5,Uniformed chameleons fight above waterfall,,not_dictated,rated,"A close-up of two chameleons wearing karate uniforms and fighting, jumping over a waterfall.",Animals,Perspective,flux/P0777.jpg
+P0778,flux,5,Two contrails form an X in blue sky,,not_dictated,rated,two chemtrails forming an X in blue sky,Outdoor Scenes,Quantity,flux/P0778.jpg
+P0779,flux,2.5,Bird lands on a stump-like object rather than a recognizable bat,,not_dictated,rated,a bird landing on a bat,Animals,Linguistic Structures,flux/P0779.jpg
+P0780,flux,4,"Tipped wine and couch match, stain lettering is slightly garbled",,not_dictated,rated,"A glass of red wine tipped over on a couch, with a stain that writes ""OOPS"" on the couch.",Indoor Scenes,Writing & Symbols,flux/P0780.jpg
+P0781,flux,5,Christmas tree rides on toy train,,not_dictated,rated,a Christmas tree on a toy train,Artifacts,Imagination,flux/P0781.jpg
+P0782,flux,4,Circular star map shows constellation-like connections,,not_dictated,rated,a diagram of the star constellations,Illustrations,Style & Format,flux/P0782.jpg
+P0783,flux,5,Single light beam illuminates raccoon portrait on easel,,not_dictated,rated,A single beam of light enter the room from the ceiling. The beam of light is illuminating an easel. On the easel there is a Rembrandt painting of a raccoon,Indoor Scenes,Complex,flux/P0783.jpg
+P0784,flux,4,Cloud faintly resembles an elephant and trunk,,not_dictated,rated,a cloud in the shape of a elephant,Outdoor Scenes,Style & Format,flux/P0784.jpg
+P0785,flux,4.5,"Landmarks and swirling stars match, style is not strongly anime",,not_dictated,rated,"An anime illustration of Sydney Opera House sitting next to Eiffel tower, under a blue night sky of roiling energy, exploding yellow stars, and radiating swirls of blu",World Knowledge,Complex,flux/P0785.jpg
+P0786,flux,3,"Robot, lemur and fruits appear, wombat is missing",,not_dictated,rated,A robot gives a wombat an orange and a lemur a banana.,Animals,Linguistic Structures,flux/P0786.jpg
+P0787,flux,5,Saint Bernard raises paws with girl behind its head,,not_dictated,rated,a Saint Bernard standing up with its paws in the air. A young girl is seated on the dog's shoulders.,People,Complex,flux/P0787.jpg
+P0788,flux,5,Several red blocks and one blue block,,not_dictated,rated,several red lego blocks and one blue one,Artifacts,Properties & Positioning,flux/P0788.jpg
+P0789,flux,5,Coach smiles while a player tosses a frisbee,,not_dictated,rated,The coach smiled at the player tossed the frisbee,People,Linguistic Structures,flux/P0789.jpg
+P0790,flux,5,Large gift wrapped with red ribbon,,not_dictated,rated,a large present with a red ribbon,Artifacts,Fine-grained Detail,flux/P0790.jpg
+P0791,flux,4,Yellow box overlaps the right side of blue sphere,,not_dictated,rated,a yellow box to the right of a blue sphere,Illustrations,Properties & Positioning,flux/P0791.jpg
+P0792,flux,5,Eiffel Tower is right of Opera House with mountain behind,,not_dictated,rated,"the Sydney Opera House with the Eiffel tower sitting on the right, and Mount Everest rising above",World Knowledge,Complex,flux/P0792.jpg
+P0793,flux,5,Kitchen contains a large refrigerator,,not_dictated,rated,a kitchen with a large refrigerator,Indoor Scenes,Simple Detail,flux/P0793.jpg
+P0794,flux,5,Lizard clearly shown,,not_dictated,rated,a lizard,Animals,Basic,flux/P0794.jpg
+P0795,flux,5,Peaceful lakeside drawing,,not_dictated,rated,a drawing of a peaceful lakeside landscape,Arts,Style & Format,flux/P0795.jpg
+P0796,flux,5,Whale is visible below ocean surface,,not_dictated,rated,a whale,Animals,Basic,flux/P0796.jpg
+P0797,flux,5,Woman in glasses reads thick book at dark wood desk,,not_dictated,rated,a young woman with glasses reading a thick book at a mahogany desk,People,Complex,flux/P0797.jpg
+P0798,flux,5,Cheese and ham farm animals appear on wood board with dog behind,,not_dictated,rated,"A group of farm animals (cows, sheep, and pigs) made out of cheese and ham, on a wooden board. There is a dog in the background eyeing the board hungrily.",Food & Beverage,Imagination,flux/P0798.jpg
+P0799,flux,4,"Great Wall recognizable, viewpoint appears elevated along wall",,not_dictated,rated,view of the Great Wall from its base,World Knowledge,Perspective,flux/P0799.jpg
+P0800,flux,5,"Metallic pharaoh with goggles, jacket and shuttle shirt",,not_dictated,rated,A portrait of a metal statue of a pharaoh wearing steampunk glasses and a leather jacket over a white t-shirt that has a drawing of a space shuttle on it.,World Knowledge,Complex,flux/P0800.jpg

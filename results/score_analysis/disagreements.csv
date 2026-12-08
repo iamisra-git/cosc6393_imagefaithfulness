@@ -1,0 +1,121 @@
+﻿Model,method_a,method_b,Prompt_ID,Challenge,Prompt,score_a,score_b,gap,gap_unit,Astra_Reason
+flux,TIFA,SigLIP2,P0275,Perspective,"A close-up of two mantis wearing karate uniforms and fighting, jumping over a waterfall.",0.2,0.369286,95.0402,percentile points,Two uniformed mantises fight midair at waterfall
+flux,TIFA,SigLIP2,P0658,Style & Format,Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Charcoal.,0.166667,0.301611,92.2922,percentile points,"Charcoal-like gecko drawing, flag and hat look atypical"
+flux,TIFA,SigLIP2,P0124,Style & Format,Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Comic.,0.2,0.307633,92.0912,percentile points,Comic gecko has conductor hat and yin-yang flag
+flux,TIFA,SigLIP2,P0225,Complex,"A wombat sits in a yellow beach chair, while sipping a martini that is on his laptop keyboard. The wombat is wearing a white panama hat and a floral Hawaiian shirt. Out-of-focus palm trees in the background.",0.2,0.303963,90.7507,percentile points,"Wombat and accessories match, sipping is unclear"
+flux,TIFA,SigLIP2,P0646,Style & Format,Icon of a red heart,1,0.0874486,90.6836,percentile points,"Red heart is prominent, with decorative framing"
+flux,TIFA,SigLIP2,P0397,Simple Detail,The sunset on the beach is wonderful,1,0.0976754,90.1475,percentile points,Clear sunset at the beach
+flux,TIFA,SigLIP2,P0633,Perspective,"A smiling sloth wearing a leather jacket, bowtie, kilt and cowboy hat. The sloth is holding a quarterstaff and a big book. The sloth is standing on grass a few feet in front of a rusty old VW van with flowers painted on it. wide-angle lens from below.",0.166667,0.28873,89.4772,percentile points,"Sloth, requested costume and props appear before old floral van"
+flux,TIFA,SigLIP2,P0268,Basic,a flag,1,0.107243,89.2091,percentile points,Flag clearly depicted
+flux,TIFA,SigLIP2,P0521,Basic,intelligence,1,0.107296,89.0751,percentile points,Glowing brain and circuitry effectively symbolize intelligence
+flux,TIFA,SigLIP2,P0396,Imagination,"A castle made of tortilla chips, in a river made of salsa. There are tiny burritos walking around the castle",0,0.278966,88.7399,percentile points,"Chip-like castle and salsa shown, walking burritos absent"
+flux,TIFA,Astra,P0452,Linguistic Structures,a black dog sitting between a bush and a pair of green pants standing up with nobody inside them,0.833333,2,80.563,percentile points,"Dog and bush are present, but green clothes are worn by dog"
+flux,TIFA,Astra,P0004,Quantity,four green glass bottles,1,3,80.1609,percentile points,"Green glass bottles visible, but five necks appear"
+flux,TIFA,Astra,P0140,Perspective,a view of the Earth from the moon,1,3,80.1609,percentile points,"Both bodies appear, but viewing angle is wrong"
+flux,TIFA,Astra,P0176,Style & Format,a diagram of brain function,1,3,80.1609,percentile points,Brain diagram with mostly illegible function labels
+flux,TIFA,Astra,P0736,Quantity,three small yellow boxes,1,3,80.1609,percentile points,More than three yellow boxes visible
+flux,TIFA,Astra,P0042,Imagination,A horse sitting on an astronaut's shoulders.,0.8,2,75.8713,percentile points,Horse head on a spacesuit replaces the requested arrangement
+flux,TIFA,Astra,P0199,Writing & Symbols,the words 'KEEP OFF THE GRASS' on a sign next to a lawn,0.8,2,75.8713,percentile points,"Sign and lawn shown, but most requested words are missing"
+flux,TIFA,Astra,P0648,Quantity,five green peppers to the right of two red onions,0.8,2.5,74.1957,percentile points,Both ingredients appear but counts and placement differ
+flux,TIFA,Astra,P0168,Linguistic Structures,Four deer surrounding a moose.,0,5,68.4316,percentile points,Four deer flank a central moose
+flux,TIFA,Astra,P0189,Perspective,a close-up of the keys of a piano,0,5,68.4316,percentile points,Close-up shows piano keys
+flux,TIFA,Human,P0005,Basic,a motorcycle,1,3,78.2528,percentile points,Motorcycle clearly depicted
+flux,TIFA,Human,P0140,Perspective,a view of the Earth from the moon,1,3,78.2528,percentile points,"Both bodies appear, but viewing angle is wrong"
+flux,TIFA,Human,P0004,Quantity,four green glass bottles,1,4,72.6766,percentile points,"Green glass bottles visible, but five necks appear"
+flux,TIFA,Human,P0042,Imagination,A horse sitting on an astronaut's shoulders.,0.8,2,71.3755,percentile points,Horse head on a spacesuit replaces the requested arrangement
+flux,TIFA,Human,P0161,Imagination,a man with puppet that looks like a king,0.8,2,71.3755,percentile points,"Man wears crown, puppet resembles an animal"
+flux,TIFA,Human,P0199,Writing & Symbols,the words 'KEEP OFF THE GRASS' on a sign next to a lawn,0.8,2,71.3755,percentile points,"Sign and lawn shown, but most requested words are missing"
+flux,TIFA,Human,P0147,Complex,"a white robot, a red robot and a black robot standing together",0.8,3,63.9405,percentile points,"Three robots present, but white and red designs overlap"
+flux,TIFA,Human,P0068,Writing & Symbols,a laptop with a maze sticker on it,0.75,2,62.8253,percentile points,Maze sticker is on laptop lid
+flux,TIFA,Human,P0168,Linguistic Structures,Four deer surrounding a moose.,0,5,58.1784,percentile points,Four deer flank a central moose
+flux,TIFA,Human,P0189,Perspective,a close-up of the keys of a piano,0,5,58.1784,percentile points,Close-up shows piano keys
+flux,SigLIP2,Astra,P0786,Linguistic Structures,A robot gives a wombat an orange and a lemur a banana.,0.305478,3,84.6925,percentile points,"Robot, lemur and fruits appear, wombat is missing"
+flux,SigLIP2,Astra,P0422,Writing & Symbols,"a grumpy porcupine handing a check for $10,000 to a smiling peacock",0.290598,3,81.7513,percentile points,"Animals and check visible, but amount is wrong"
+flux,SigLIP2,Astra,P0119,Fine-grained Detail,a baby daikon radish in a tutu walking a dog,0.257894,2,81.484,percentile points,"Dog wears tutu, with no separate radish walker"
+flux,SigLIP2,Astra,P0405,Imagination,A bowl of soup that looks like a monster spray-painted on a wall,0.289817,3,81.2166,percentile points,"Soup is foregrounded, monster is painted separately"
+flux,SigLIP2,Astra,P0491,Complex,a portrait of a statue of anubis with a crown and wearing a yellow t-shirt that has a space shuttle drawn on it,0.289692,3,81.0829,percentile points,"Crown and yellow shuttle shirt shown, statue looks human"
+flux,SigLIP2,Astra,P0612,Writing & Symbols,a dog wearing a baseball cap backwards and writing BONEZ on a chalkboard,0.28965,3,80.9492,percentile points,"Dog and chalkboard appear, cap is forward and writing action absent"
+flux,SigLIP2,Astra,P0600,Style & Format,Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Marble statue.,0.337658,3.5,79.2112,percentile points,"Gecko-like figure has hat and flag, but looks painted rather than marble"
+flux,SigLIP2,Astra,P0271,Complex,an invisible man wearing horn-rimmed glasses and a pearl bead necklase while looking at his phone,0.279446,3,78.6765,percentile points,"Glasses, pearls and phone match, man is visible"
+flux,SigLIP2,Astra,P0396,Imagination,"A castle made of tortilla chips, in a river made of salsa. There are tiny burritos walking around the castle",0.278966,3,78.4091,percentile points,"Chip-like castle and salsa shown, walking burritos absent"
+flux,SigLIP2,Astra,P0297,Complex,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like pandas. All of the pandas are wearing colorful sunglasses.",0.250634,2,78.4091,percentile points,"Panda emojis present, but grid and expressions differ"
+flux,SigLIP2,Human,P0068,Writing & Symbols,a laptop with a maze sticker on it,0.290929,2,89.4834,percentile points,Maze sticker is on laptop lid
+flux,SigLIP2,Human,P0051,Imagination,square blue apples on a tree with circular yellow leaves,0.298641,3,83.2103,percentile points,"Blue apples and yellow leaves shown, shapes are approximate"
+flux,SigLIP2,Human,P0119,Fine-grained Detail,a baby daikon radish in a tutu walking a dog,0.257894,2,79.5203,percentile points,"Dog wears tutu, with no separate radish walker"
+flux,SigLIP2,Human,P0297,Complex,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like pandas. All of the pandas are wearing colorful sunglasses.",0.250634,2,77.6753,percentile points,"Panda emojis present, but grid and expressions differ"
+flux,SigLIP2,Human,P0273,Properties & Positioning,a metallic blue sphere to the left of a yellow box made of felt,0.263826,3,75.0923,percentile points,Metallic blue sphere sits inside the yellow felt box
+flux,SigLIP2,Human,P0167,Complex,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like dogs. All of the dogs are wearing blue turtlenecks.",0.235895,2,69.9262,percentile points,"Four dog emojis, but clothing and expressions are incomplete"
+flux,SigLIP2,Human,P0161,Imagination,a man with puppet that looks like a king,0.234136,2,69.1882,percentile points,"Man wears crown, puppet resembles an animal"
+flux,SigLIP2,Human,P0042,Imagination,A horse sitting on an astronaut's shoulders.,0.231761,2,67.7122,percentile points,Horse head on a spacesuit replaces the requested arrangement
+flux,SigLIP2,Human,P0137,Writing & Symbols,"a cartoon of a dog saying ""I see what you did there""",0.243919,3,67.7122,percentile points,"Cartoon dog is right, but phrase changes and omits words"
+flux,SigLIP2,Human,P0094,Perspective,an overhead view of a pickup truck with boxes in its flatbed,0.241727,3,66.6052,percentile points,Overhead pickup bed is filled with boxes
+flux,Astra,Human,P0097,Style & Format,The Oriental Pearl in sketch style,1,5,4,score points,Sketch lacks recognizable Oriental Pearl Tower
+flux,Astra,Human,P0068,Writing & Symbols,a laptop with a maze sticker on it,5,2,3,score points,Maze sticker is on laptop lid
+flux,Astra,Human,P0126,Imagination,an espresso machine that makes coffee from human souls,5,2,3,score points,Espresso machine surrounded by ghost-like figures
+flux,Astra,Human,P0127,Simple Detail,an old-fashioned cocktail,5,2,3,score points,Recognizable old-fashioned cocktail
+flux,Astra,Human,P0226,Properties & Positioning,a red swirl above a black dashed line.,2,5,3,score points,"Red ring over solid line, without swirl or dashes"
+flux,Astra,Human,P0005,Basic,a motorcycle,5,3,2,score points,Motorcycle clearly depicted
+flux,Astra,Human,P0007,Linguistic Structures,supercalifragilisticexpialidocious,2,4,2,score points,Word attempted with major spelling errors
+flux,Astra,Human,P0018,Linguistic Structures,a car with no windows,3,5,2,score points,Vehicle has visible window glass
+flux,Astra,Human,P0035,Basic,a city intersection,5,3,2,score points,Street signs and signals identify a city intersection
+flux,Astra,Human,P0037,Style & Format,A photo of a dragonfly made of water.,3,5,2,score points,"Dragonfly sits near water, but appears solid"
+sdxl,TIFA,SigLIP2,P0600,Style & Format,Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Marble statue.,0,0.306902,96.1881,percentile points,"Gecko-like marble statue wears cap, flag is absent"
+sdxl,TIFA,SigLIP2,P0521,Basic,intelligence,1,0.0358334,93.8374,percentile points,Geometric collage offers little clear indication of intelligence
+sdxl,TIFA,SigLIP2,P0079,Simple Detail,a blue t-shirt,1,0.0831091,92.5667,percentile points,Blue T-shirt clearly shown
+sdxl,TIFA,SigLIP2,P0710,Fine-grained Detail,A map of the United States made out of sushi on the table.,0,0.281908,92.3761,percentile points,Sushi pieces form a recognizable United States outline
+sdxl,TIFA,SigLIP2,P0275,Perspective,"A close-up of two mantis wearing karate uniforms and fighting, jumping over a waterfall.",0.2,0.323417,91.169,percentile points,"Mantis-like insects fight at waterfall, full uniforms missing"
+sdxl,TIFA,SigLIP2,P0396,Imagination,"A castle made of tortilla chips, in a river made of salsa. There are tiny burritos walking around the castle",0.166667,0.282896,89.8348,percentile points,"Chip-like castle visible, salsa river and walking burritos not clear"
+sdxl,TIFA,SigLIP2,P0019,Simple Detail,beautiful fireworks in the sky,1,0.115529,89.6442,percentile points,Colorful fireworks fill the sky
+sdxl,TIFA,SigLIP2,P0614,Imagination,An oil painting of a two-story house lifting off the ground like a rocket.,0,0.270363,89.4536,percentile points,"Painted house appears raised, rocket exhaust comes from a separate-looking object"
+sdxl,TIFA,SigLIP2,P0607,Writing & Symbols,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. woodcut,0.2,0.297852,89.3901,percentile points,"Woodcut shows hatted tiger and yin-yang, distinct held skateboard unclear"
+sdxl,TIFA,SigLIP2,P0694,Perspective,two people facing each other,1,0.116629,89.263,percentile points,Two silhouetted people face each other
+sdxl,TIFA,Astra,P0521,Basic,intelligence,1,2,92.5667,percentile points,Geometric collage offers little clear indication of intelligence
+sdxl,TIFA,Astra,P0119,Fine-grained Detail,a baby daikon radish in a tutu walking a dog,0.8,2.5,78.9072,percentile points,"Small dog wears tutu, no separate radish walker"
+sdxl,TIFA,Astra,P0222,Complex,a glass of orange juice to the right of a plate with buttered toast on it,0.8,2.5,78.9072,percentile points,"Toast and juice appear, but position and placement on plate differ"
+sdxl,TIFA,Astra,P0134,Style & Format,A photo of a maple leaf made of water.,1,3,78.1449,percentile points,Leaf is surrounded by water but looks solid
+sdxl,TIFA,Astra,P0307,Quantity,a family of four posing at the Grand Canyon,1,3,78.1449,percentile points,"Canyon family groups appear, but neither view shows four clearly"
+sdxl,TIFA,Astra,P0239,Complex,"Renaissance portrayals of the Virgin Mary, seated in a loggia. Behind her is a hazy and seemingly isolated landscape imagined by the artist and painted using sfumato.",0,5,76.0483,percentile points,Seated Mary in loggia with softly rendered landscape
+sdxl,TIFA,Astra,P0338,Basic,a musical note,0,5,76.0483,percentile points,Music notes clearly visible
+sdxl,TIFA,Astra,P0564,Imagination,A giant cobra snake made from salad,0,5,76.0483,percentile points,Cobra is assembled from salad-like ingredients
+sdxl,TIFA,Astra,P0624,Simple Detail,a subway train,0,5,76.0483,percentile points,Recognizable subway interior
+sdxl,TIFA,Astra,P0663,Imagination,A giant cobra snake made from pancakes,0,5,76.0483,percentile points,Cobra coils in pancake-like layers on plate
+sdxl,TIFA,Human,P0119,Fine-grained Detail,a baby daikon radish in a tutu walking a dog,0.8,2,75,percentile points,"Small dog wears tutu, no separate radish walker"
+sdxl,TIFA,Human,P0222,Complex,a glass of orange juice to the right of a plate with buttered toast on it,0.8,2,75,percentile points,"Toast and juice appear, but position and placement on plate differ"
+sdxl,TIFA,Human,P0239,Complex,"Renaissance portrayals of the Virgin Mary, seated in a loggia. Behind her is a hazy and seemingly isolated landscape imagined by the artist and painted using sfumato.",0,5,75,percentile points,Seated Mary in loggia with softly rendered landscape
+sdxl,TIFA,Human,P0143,Properties & Positioning,a large yellow sphere behind a small purple pyramid,0.166667,5,72.7891,percentile points,Large yellow sphere behind small purple pyramid
+sdxl,TIFA,Human,P0130,Style & Format,"panda mad scientist mixing sparkling chemicals, high-contrast painting",0.2,5,69.898,percentile points,Panda works with bright green laboratory chemicals in a high-contrast image
+sdxl,TIFA,Human,P0236,Fine-grained Detail,a horse chewing a large blue flower,0.2,5,69.898,percentile points,Horse holds blue flower in mouth
+sdxl,TIFA,Human,P0134,Style & Format,A photo of a maple leaf made of water.,1,3,69.2177,percentile points,Leaf is surrounded by water but looks solid
+sdxl,TIFA,Human,P0199,Writing & Symbols,the words 'KEEP OFF THE GRASS' on a sign next to a lawn,1,3,69.2177,percentile points,"Sign sits by a lawn, but only KEEP OFF is legible"
+sdxl,TIFA,Human,P0059,Fine-grained Detail,a old-time car with a large front grille,0.25,5,63.4354,percentile points,Vintage car has prominent grille
+sdxl,TIFA,Human,P0091,Simple Detail,robots meditating,0.25,5,63.4354,percentile points,Two robots sit in meditation poses
+sdxl,SigLIP2,Astra,P0323,Writing & Symbols,a cat sitting on a box with a drawing of an elephant on it,0.272736,2.5,86.692,percentile points,"Elephant and box appear, but no cat sits on the box"
+sdxl,SigLIP2,Astra,P0153,Writing & Symbols,"The saying ""BE EXCELLENT TO EACH OTHER"" written with carved letters on driftwood.",0.258403,2,85.4246,percentile points,"Wood and carved-looking text match, saying is garbled"
+sdxl,SigLIP2,Astra,P0297,Complex,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like pandas. All of the pandas are wearing colorful sunglasses.",0.266486,2.5,84.4106,percentile points,Many emojis with sunglasses rather than four consistent pandas
+sdxl,SigLIP2,Astra,P0173,Complex,"a statue of Abraham Lincoln wearing an opaque and shiny astronaut's helmet. The statue sits on the moon, with the planet Earth in the sky.",0.266262,2.5,84.2839,percentile points,Lincoln statue appears without a helmet or lunar scene
+sdxl,SigLIP2,Astra,P0205,Complex,An empty fireplace with a television above it. The TV shows a lion hugging a giraffe.,0.265886,2.5,84.0304,percentile points,"Fireplace and animals appear, but fire is lit and animals are separate"
+sdxl,SigLIP2,Astra,P0211,Writing & Symbols,"The saying ""BE EXCELLENT TO EACH OTHER"" written on a red brick wall with a graffiti image of a green alien wearing a tuxedo. A yellow fire hydrant is on a sidewalk in the foreground.",0.307684,3,82.4461,percentile points,"Brick wall and green alien match; phrase, tuxedo and hydrant are incomplete"
+sdxl,SigLIP2,Astra,P0273,Properties & Positioning,a metallic blue sphere to the left of a yellow box made of felt,0.259639,2.5,82.3828,percentile points,"Blue and yellow geometric objects appear, colors and relationship differ"
+sdxl,SigLIP2,Astra,P0369,Writing & Symbols,"""G I G G L E"" painted in thick colorful lettering as graffiti on a faded red brick wall with a splotch of exploding white paint.",0.307678,3,82.3194,percentile points,"Colorful brick graffiti appears, phrase and original white burst are unclear"
+sdxl,SigLIP2,Astra,P0167,Complex,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like dogs. All of the dogs are wearing blue turtlenecks.",0.258938,2.5,82.0025,percentile points,"Many dog emojis with varied expressions, layout and clothing differ"
+sdxl,SigLIP2,Astra,P0119,Fine-grained Detail,a baby daikon radish in a tutu walking a dog,0.258853,2.5,81.8758,percentile points,"Small dog wears tutu, no separate radish walker"
+sdxl,SigLIP2,Human,P0205,Complex,An empty fireplace with a television above it. The TV shows a lion hugging a giraffe.,0.265886,1.5,87.1622,percentile points,"Fireplace and animals appear, but fire is lit and animals are separate"
+sdxl,SigLIP2,Human,P0151,Simple Detail,an ostrich standing on a couch,0.272032,2,85.1351,percentile points,Ostrich stands on floor in front of couch
+sdxl,SigLIP2,Human,P0297,Complex,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like pandas. All of the pandas are wearing colorful sunglasses.",0.266486,2,82.4324,percentile points,Many emojis with sunglasses rather than four consistent pandas
+sdxl,SigLIP2,Human,P0173,Complex,"a statue of Abraham Lincoln wearing an opaque and shiny astronaut's helmet. The statue sits on the moon, with the planet Earth in the sky.",0.266262,2,82.0946,percentile points,Lincoln statue appears without a helmet or lunar scene
+sdxl,SigLIP2,Human,P0273,Properties & Positioning,a metallic blue sphere to the left of a yellow box made of felt,0.259639,2,80.0676,percentile points,"Blue and yellow geometric objects appear, colors and relationship differ"
+sdxl,SigLIP2,Human,P0167,Complex,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like dogs. All of the dogs are wearing blue turtlenecks.",0.258938,2,79.3919,percentile points,"Many dog emojis with varied expressions, layout and clothing differ"
+sdxl,SigLIP2,Human,P0119,Fine-grained Detail,a baby daikon radish in a tutu walking a dog,0.258853,2,79.0541,percentile points,"Small dog wears tutu, no separate radish walker"
+sdxl,SigLIP2,Human,P0042,Imagination,A horse sitting on an astronaut's shoulders.,0.241319,1,78.3784,percentile points,"Astronaut rides horse, reversing the requested relationship"
+sdxl,SigLIP2,Human,P0153,Writing & Symbols,"The saying ""BE EXCELLENT TO EACH OTHER"" written with carved letters on driftwood.",0.258403,2,78.3784,percentile points,"Wood and carved-looking text match, saying is garbled"
+sdxl,SigLIP2,Human,P0012,Imagination,a spaceship hovering over The Alamo,0.237607,1,76.6892,percentile points,Spaceship appears over a colonnaded building unlike the Alamo
+sdxl,Astra,Human,P0012,Imagination,a spaceship hovering over The Alamo,3,1,2,score points,Spaceship appears over a colonnaded building unlike the Alamo
+sdxl,Astra,Human,P0018,Linguistic Structures,a car with no windows,3,1,2,score points,Vehicle has visible glass windows
+sdxl,Astra,Human,P0082,Complex,"A raccoon wearing formal clothes, wearing a tophat and holding a cane. The raccoon is holding a garbage bag. Oil painting in the style of Vincent Van Gogh.",4,2,2,score points,"Raccoon, hat and cane shown; bag is unclear"
+sdxl,Astra,Human,P0022,Quantity,300 movie titles,2.5,1,1.5,score points,"A grid of movie-like titles appears, well below 300"
+sdxl,Astra,Human,P0052,Complex,a man in a business suit on a ladder that is leaning up against the side of a white house,4.5,3,1.5,score points,Man climbs ladder against white house; suit jacket not visible
+sdxl,Astra,Human,P0007,Linguistic Structures,supercalifragilisticexpialidocious,3,2,1,score points,"Mary Poppins imagery evokes the word, but lettering is garbled"
+sdxl,Astra,Human,P0010,Properties & Positioning,a red box to the right of a green sphere,2,1,1,score points,"Green sphere shown, but red shape is not a distinct box to its right"
+sdxl,Astra,Human,P0016,Perspective,the eye of the planet Jupiter,3,2,1,score points,"Literal eye shown, with little recognizable Jupiter imagery"
+sdxl,Astra,Human,P0017,Imagination,A city in 4-dimensional space-time,4,3,1,score points,Geometrically layered city suggests an unusual spatial dimension
+sdxl,Astra,Human,P0042,Imagination,A horse sitting on an astronaut's shoulders.,2,1,1,score points,"Astronaut rides horse, reversing the requested relationship"

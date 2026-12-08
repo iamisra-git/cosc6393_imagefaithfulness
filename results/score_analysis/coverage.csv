@@ -1,0 +1,26 @@
+﻿Model,Challenge,target_rows,TIFA,SigLIP2,Astra,Human,all_ai_scores,all_ai_and_human_scores
+all,all,1600,1533,1537,1537,567,1533,563
+flux,all,800,746,748,748,271,746,269
+flux,Basic,80,73,75,75,32,73,30
+flux,Complex,80,75,75,75,26,75,26
+flux,Fine-grained Detail,79,72,72,72,24,72,24
+flux,Imagination,79,72,72,72,24,72,24
+flux,Linguistic Structures,61,58,58,58,25,58,25
+flux,Perspective,70,65,65,65,26,65,26
+flux,Properties & Positioning,35,33,33,33,8,33,8
+flux,Quantity,79,74,74,74,24,74,24
+flux,Simple Detail,79,77,77,77,30,77,30
+flux,Style & Format,79,73,73,73,25,73,25
+flux,Writing & Symbols,79,74,74,74,27,74,27
+sdxl,all,800,787,789,789,296,787,294
+sdxl,Basic,80,75,77,77,33,75,31
+sdxl,Complex,80,79,79,79,29,79,29
+sdxl,Fine-grained Detail,79,78,78,78,28,78,28
+sdxl,Imagination,79,78,78,78,28,78,28
+sdxl,Linguistic Structures,61,59,59,59,27,59,27
+sdxl,Perspective,70,70,70,70,29,70,29
+sdxl,Properties & Positioning,35,35,35,35,9,35,9
+sdxl,Quantity,79,78,78,78,26,78,26
+sdxl,Simple Detail,79,79,79,79,30,79,30
+sdxl,Style & Format,79,78,78,78,27,78,27
+sdxl,Writing & Symbols,79,78,78,78,30,78,30

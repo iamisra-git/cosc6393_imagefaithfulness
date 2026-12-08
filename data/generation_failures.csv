@@ -1,0 +1,70 @@
+model,Prompt_ID,error
+flux,P0175,"ReplicateError Details:
+status: 429
+detail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~1s."
+flux,P0198,"ReplicateError Details:
+status: 502"
+flux,P0208,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0211,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0215,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0218,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0219,"ReplicateError Details:
+status: 429
+detail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~1s."
+flux,P0223,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0227,"ReplicateError Details:
+status: 429
+detail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~2s."
+flux,P0231,"ReplicateError Details:
+status: 429
+detail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~6s."
+flux,P0232,[Errno 11001] getaddrinfo failed
+flux,P0233,[Errno 11001] getaddrinfo failed
+flux,P0234,[Errno 11001] getaddrinfo failed
+flux,P0235,[Errno 11001] getaddrinfo failed
+flux,P0236,[Errno 11001] getaddrinfo failed
+flux,P0237,[Errno 11001] getaddrinfo failed
+flux,P0238,[Errno 11001] getaddrinfo failed
+flux,P0239,[Errno 11001] getaddrinfo failed
+flux,P0240,[Errno 11001] getaddrinfo failed
+flux,P0241,[Errno 11001] getaddrinfo failed
+flux,P0242,[Errno 11001] getaddrinfo failed
+flux,P0243,[Errno 11001] getaddrinfo failed
+flux,P0244,[Errno 11001] getaddrinfo failed
+flux,P0245,[Errno 11001] getaddrinfo failed
+flux,P0246,[Errno 11001] getaddrinfo failed
+flux,P0247,[Errno 11001] getaddrinfo failed
+flux,P0248,[Errno 11001] getaddrinfo failed
+flux,P0249,[Errno 11001] getaddrinfo failed
+flux,P0250,[Errno 11001] getaddrinfo failed
+flux,P0328,The read operation timed out
+flux,P0413,[Errno 11001] getaddrinfo failed
+flux,P0414,[Errno 11001] getaddrinfo failed
+flux,P0415,[Errno 11001] getaddrinfo failed
+flux,P0416,[Errno 11001] getaddrinfo failed
+flux,P0417,[Errno 11001] getaddrinfo failed
+flux,P0418,[Errno 11001] getaddrinfo failed
+flux,P0419,[Errno 11001] getaddrinfo failed
+flux,P0420,[Errno 11001] getaddrinfo failed
+flux,P0421,[Errno 11001] getaddrinfo failed
+flux,P0471,The read operation timed out
+flux,P0544,The read operation timed out
+flux,P0626,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0642,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0645,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0668,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0671,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0675,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0678,[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)
+flux,P0683,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0686,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0690,[WinError 10054] An existing connection was forcibly closed by the remote host
+flux,P0751,"ReplicateError Details:
+status: 429
+detail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~1s."
+flux,P0758,"ReplicateError Details:
+status: 429
+detail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~1s."
+flux,P0773,"ReplicateError Details:
+status: 429
+detail: Request was throttled. Your rate limit for creating predictions is reduced to 6 requests per minute with a burst of 1 requests while you have less than $5.0 in credit. Your rate limit resets in ~1s."
